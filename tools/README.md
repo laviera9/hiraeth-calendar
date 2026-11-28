@@ -9,3 +9,13 @@
 - 各イベントの特典・チケット・食い違い注記は折りたたみ。開場・開演・出番・メンバーの出欠・こはくの重要情報は見える位置に残す。
 - 「今日」の印も JavaScript が日本時間で付けるので、日付クラスの付け忘れがあっても表示はずれない。
 - ホーム画面アイコン（apple-touch-icon.png / icons/ / favicon / manifest.json）は静的ファイル。index.html の <head> にある icon と manifest の link は消さない。hime_overlay.py は <!--HO--> 以外の head を触らない。
+
+毎日更新の手順に追加: `python3 tools/hime_overlay.py` のあと（または index.html だけを直したあと）に `python3 tools/write_build_version.py` を実行する。version.json と `<meta name="build">` が今の日本時間に更新される。これを push すると、開いているページが古いコピーを捨てて最新版を取りにいける。
+
+キャッシュと「更新」ボタン:
+- GitHub Pages は HTML / .ics / manifest に Cache-Control: max-age=600（10分）を付ける。サービスワーカーは使っていない。予定データは hiraeth_tokyo.ics を実行時に読み込むのではなく、index.html に直接書いてある。
+- このため、iPhone のホーム画面アプリ（standalone）や通常のブラウザ再読み込みでも、最大10分＋端末側のキャッシュで古いページが出ることがある。
+- 対策: no-cache の meta、開いたときとフォアグラウンドに戻ったとき（visibilitychange / pageshow）に version.json を cache: 'no-store' と ?v=時刻 で取り、ページ内の build と違えば ?v=時刻 を付けて再読み込みする。誰でも使える ↻ ボタンも同じキャッシュ回避の再読み込みをする。manifest.json の start_url は ./?app=1 で、ホーム画面アプリ用の入口を分けている。
+- 「更新」（Bot 再確認）ボタンは初期状態では出ない。オーナー用 URL（?owner=キー）を一度開くと、ページの JS が SHA-256(キー) を埋め込んだハッシュと比べ、合えば localStorage にフラグを残してアドレスバーからパラメータを外す。キーそのものはリポジトリに置かない。実体の権限チェックは GitHub Actions（.github/workflows/refresh.yml）で、laviera9 がタイトルに「更新」を含む issue を立てたときだけ webhook を飛ばす。
+- ボタンを押すと確認ダイアログのあと、キャッシュ回避の再読み込みと、refresh ラベル付きの issue 作成画面を新しいタブで開く。GitHub で laviera9 としてサインインした状態で「Submit new issue」を押すと、Bot がひめ・公式のポストと公式サイトを読み直す。反映まで数分。
+- ホーム画面アプリの localStorage は iOS では Safari と別になることがある。アプリ側でもオーナー用 URL を一度開くか、オーナー用 URL を開いた状態でホーム画面に追加する（start_url にはキーを入れない。最近の iOS では、そのページから追加するとフラグが引き継がれることがある）。フラグを消すには「この端末のオーナー設定を解除」。

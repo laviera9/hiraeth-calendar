@@ -1,0 +1,32 @@
+name: Refresh calendar
+
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  refresh:
+    if: github.event.issue.user.login == 'laviera9' && contains(github.event.issue.title, '更新')
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Notify webhook
+        env:
+          REFRESH_WEBHOOK_URL: ${{ secrets.REFRESH_WEBHOOK_URL }}
+          REFRESH_WEBHOOK_SECRET: ${{ secrets.REFRESH_WEBHOOK_SECRET }}
+        run: |
+          set +x
+          curl -fsS -X POST \
+            -H "Authorization: Bearer ${REFRESH_WEBHOOK_SECRET}" \
+            -H "Content-Type: application/json" \
+            --data "{\"source\":\"hiraeth-calendar-button\",\"issue\":${{ github.event.issue.number }},\"requested_at\":\"${{ github.event.issue.created_at }}\"}" \
+            "$REFRESH_WEBHOOK_URL" \
+            >/dev/null 2>/tmp/refresh-webhook-err || { echo "webhook request failed" >&2; exit 1; }
+
+      - name: Comment and close
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body '更新を受け付けました。数分でカレンダーに反映されます（変更がなければそのままです）。'
+          gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }}
