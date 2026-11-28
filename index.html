@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="build" content="2026-11-29T02:31:12+09:00"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="build" content="2026-11-29T02:41:15+09:00"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -28,6 +28,13 @@ header h1 small{display:block;font-size:13px;color:#8a7a99;font-weight:normal;ma
 .refresh-btn:hover,.refresh-btn:focus-visible{background:#c2185b}
 .refresh-note{margin:6px 12px 0;font-size:11px;color:#8a7a99;line-height:1.4}
 .owner-clear{display:inline-block;margin-top:4px;font-size:11px;color:#8a7a99}
+.last-updated{margin:8px 0 0;font-size:13px;color:#5b4a6b;font-weight:bold;letter-spacing:.02em}
+.last-updated .lu-time{color:#e0457b}
+.reload-btn.spin{animation:reload-spin .6s linear infinite}
+@keyframes reload-spin{to{transform:rotate(360deg)}}
+.update-toast{position:fixed;left:50%;top:16px;transform:translateX(-50%) translateY(-8px);box-sizing:border-box;width:max-content;max-width:min(92vw,360px);padding:10px 16px;border-radius:12px;background:#3a3046;color:#fff;font-size:13px;font-weight:bold;line-height:1.45;text-align:center;z-index:1000;opacity:0;pointer-events:none;box-shadow:0 8px 24px rgba(58,48,70,.28);transition:opacity .2s,transform .2s}
+.update-toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
 
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;font-size:12px;color:#6c5f7a;margin:10px auto 0;max-width:900px}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px;border:1px solid #ddd}
@@ -165,6 +172,7 @@ footer{text-align:center;font-size:12px;color:#8a7a99;padding:6px 16px 28px;max-
 @media (max-width:760px){.le .ev .dt,.le .ev .hm,.le .ev .nm{font-size:12px}.le .ev .ev-more{font-size:12px}}
 </style><!--/HO--></head><body>
 <header><h1>🦅 HIRAETH.Tokyo <span class="ttl">ライブカレンダー</span><small>ヒラエス.トーキョー ／ 時刻は日本時間 ／ 今日の1週間前から先を表示</small></h1>
+<p id="last-updated" class="last-updated">最終更新 11/29(日) 2:41</p>
 <div class="toolbar"><a class="xbtn" href="https://x.com/hiraeth_tokyo" target="_blank" rel="noopener">𝕏 公式X @hiraeth_tokyo</a><button type="button" class="reload-btn" id="cache-reload" title="最新の表示に更新" aria-label="最新の表示に更新">↻</button></div>
 <div id="owner-tools" class="owner-tools"><button type="button" class="refresh-btn" id="bot-refresh">更新</button><p class="refresh-note">再確認には数分かかります。GitHub に laviera9 でサインインしている必要があります。</p><a href="#" id="owner-clear" class="owner-clear">この端末のオーナー設定を解除</a></div>
 <div class="legend"><span><i style="background:#ef6f9b"></i>ライブ</span><span><i style="background:#ffb547"></i>撮影会</span><span><i style="background:#c9b8d8"></i>詳細未発表</span><span><i style="background:#eaf5ff"></i>土曜</span><span><i style="background:#fff0f3"></i>日曜・祝日</span><span><span class="ic v" style="position:static;display:inline-block">✓</span> 公式Xの告知ポスト</span><span>🔍 公式Xの検索</span></div>
@@ -817,7 +825,84 @@ footer{text-align:center;font-size:12px;color:#8a7a99;padding:6px 16px 28px;max-
   })();
   var OWNER_HASH = "7a2ce6ebcab68417eb723328ac24bff20e593d358ffe30a7958e41d0bcf6ee23";
   var OWNER_FLAG = "hiraethCalendar.owner";
+  var LAST_BUILD_KEY = "hiraethCalendar.lastBuild";
+  var PENDING_KEY = "hiraethCalendar.pendingToast";
   var ISSUE_URL = "https://github.com/laviera9/hiraeth-calendar/issues/new?title=%E6%9B%B4%E6%96%B0%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88&labels=refresh&body=%E3%81%93%E3%81%AE%E3%81%BE%E3%81%BE%E3%80%8CSubmit%20new%20issue%E3%80%8D%E3%82%92%E6%8A%BC%E3%81%99%E3%81%A8%E3%80%81%E3%81%B2%E3%82%81%E3%83%BB%E5%85%AC%E5%BC%8F%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%81%A8%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E8%AA%AD%E3%81%BF%E7%9B%B4%E3%81%97%E3%81%A6%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%99%E3%80%82";
+
+  function formatUpdated(iso) {
+    if (!iso) return "";
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return "";
+    var parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Tokyo",
+      year: "numeric",
+      month: "numeric",
+      day: "numeric",
+      weekday: "short",
+      hour: "numeric",
+      minute: "2-digit",
+      hour12: false
+    }).formatToParts(d);
+    function val(t) {
+      var p = parts.find(function (x) { return x.type === t; });
+      return p ? p.value : "";
+    }
+    var map = { Sun: "日", Mon: "月", Tue: "火", Wed: "水", Thu: "木", Fri: "金", Sat: "土" };
+    var w = map[val("weekday")] || val("weekday");
+    var hour = val("hour");
+    if (hour === "24") hour = "0";
+    hour = String(Number(hour));
+    return String(Number(val("month"))) + "/" + String(Number(val("day"))) + "(" + w + ") " + hour + ":" + val("minute");
+  }
+  function labelFor(iso) {
+    var pretty = formatUpdated(iso);
+    return pretty ? "最終更新 " + pretty : "";
+  }
+
+  var labelEl = document.getElementById("last-updated");
+  var labelText = labelFor(LOCAL_BUILD);
+  if (labelEl) {
+    if (labelText) {
+      var time = formatUpdated(LOCAL_BUILD);
+      labelEl.textContent = "";
+      labelEl.appendChild(document.createTextNode("最終更新 "));
+      var t = document.createElement("span");
+      t.className = "lu-time";
+      t.textContent = time;
+      labelEl.appendChild(t);
+    } else {
+      labelEl.hidden = true;
+    }
+  }
+
+  if (!document.getElementById("update-toast")) {
+    var toastEl0 = document.createElement("div");
+    toastEl0.id = "update-toast";
+    toastEl0.className = "update-toast";
+    toastEl0.setAttribute("role", "status");
+    toastEl0.setAttribute("aria-live", "polite");
+    document.body.appendChild(toastEl0);
+  }
+  var toastEl = document.getElementById("update-toast");
+  var toastTimer = 0;
+  function showToast(msg, ms, then) {
+    if (!toastEl) { if (then) then(); return; }
+    if (toastTimer) clearTimeout(toastTimer);
+    toastEl.textContent = msg;
+    toastEl.classList.add("on");
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove("on");
+      toastTimer = 0;
+      if (then) then();
+    }, ms || 3000);
+  }
+
+  var reloadBtn = document.getElementById("cache-reload");
+  function spinReload(on) {
+    if (!reloadBtn) return;
+    if (on) reloadBtn.classList.add("spin");
+    else reloadBtn.classList.remove("spin");
+  }
 
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.getRegistrations().then(function (regs) {
@@ -825,14 +910,17 @@ footer{text-align:center;font-size:12px;color:#8a7a99;padding:6px 16px 28px;max-
     }).catch(function () {});
   }
 
-  function bustUrl() {
+  function bustUrl(kind) {
     var u = new URL(location.href);
     u.searchParams.delete("owner");
     u.searchParams.set("v", String(Date.now()));
+    u.searchParams.set("toast", kind === "bot" ? "bot" : "1");
     return u.pathname + u.search + u.hash;
   }
-  function reloadBust() {
-    location.replace(bustUrl());
+  function reloadBust(kind) {
+    try { sessionStorage.setItem(PENDING_KEY, kind === "bot" ? "bot" : "1"); } catch (e) {}
+    spinReload(true);
+    location.replace(bustUrl(kind));
   }
 
   var checking = false;
@@ -842,7 +930,7 @@ footer{text-align:center;font-size:12px;color:#8a7a99;padding:6px 16px 28px;max-
     fetch("version.json?v=" + Date.now(), { cache: "no-store" })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
-        if (data && data.build && data.build !== LOCAL_BUILD) reloadBust();
+        if (data && data.build && data.build !== LOCAL_BUILD) reloadBust("auto");
       })
       .catch(function () {})
       .then(function () { checking = false; });
@@ -853,8 +941,56 @@ footer{text-align:center;font-size:12px;color:#8a7a99;padding:6px 16px 28px;max-
   window.addEventListener("pageshow", function () { checkFresh(); });
   checkFresh();
 
-  var reloadBtn = document.getElementById("cache-reload");
-  if (reloadBtn) reloadBtn.addEventListener("click", function () { reloadBust(); });
+  if (reloadBtn) {
+    reloadBtn.addEventListener("click", function () { reloadBust("manual"); });
+  }
+
+  function readLastBuild() {
+    try { return localStorage.getItem(LAST_BUILD_KEY) || ""; } catch (e) { return ""; }
+  }
+  function writeLastBuild(v) {
+    try { localStorage.setItem(LAST_BUILD_KEY, v || ""); } catch (e) {}
+  }
+
+  function pendingKind() {
+    var params = new URLSearchParams(location.search);
+    var fromUrl = params.get("toast");
+    var fromSess = "";
+    try { fromSess = sessionStorage.getItem(PENDING_KEY) || ""; } catch (e) {}
+    if (fromUrl || fromSess) {
+      if (params.has("toast")) {
+        params.delete("toast");
+        var q = params.toString();
+        history.replaceState(null, "", location.pathname + (q ? "?" + q : "") + location.hash);
+      }
+      try { sessionStorage.removeItem(PENDING_KEY); } catch (e) {}
+    }
+    return fromUrl || fromSess || "";
+  }
+
+  function freshnessToast() {
+    var prev = readLastBuild();
+    var lab = labelFor(LOCAL_BUILD);
+    var changed = !!(LOCAL_BUILD && prev && prev !== LOCAL_BUILD);
+    var msg = changed
+      ? "最新の内容に更新しました（" + lab + "）"
+      : "すでに最新です（" + lab + "）";
+    if (LOCAL_BUILD) writeLastBuild(LOCAL_BUILD);
+    showToast(msg, 3000);
+  }
+
+  var kind = pendingKind();
+  if (kind) {
+    spinReload(true);
+    setTimeout(function () { spinReload(false); }, 800);
+    if (kind === "bot") {
+      showToast("Botに再確認を依頼します。GitHubで送信すると数分後に反映され、最終更新の時刻が変わります", 3000, freshnessToast);
+    } else {
+      freshnessToast();
+    }
+  } else if (LOCAL_BUILD) {
+    writeLastBuild(LOCAL_BUILD);
+  }
 
   function sha256hex(str) {
     return crypto.subtle.digest("SHA-256", new TextEncoder().encode(str)).then(function (buf) {
@@ -899,7 +1035,9 @@ footer{text-align:center;font-size:12px;color:#8a7a99;padding:6px 16px 28px;max-
     botBtn.addEventListener("click", function () {
       if (!confirm("Botにひめ・公式のポストと公式サイトを読み直してもらいますか？GitHubの画面で送信ボタンを押すと始まります")) return;
       window.open(ISSUE_URL, "_blank", "noopener");
-      reloadBust();
+      showToast("Botに再確認を依頼します。GitHubで送信すると数分後に反映され、最終更新の時刻が変わります", 3000);
+      spinReload(true);
+      setTimeout(function () { reloadBust("manual"); }, 2800);
     });
   }
   var clearLink = document.getElementById("owner-clear");
@@ -912,4 +1050,5 @@ footer{text-align:center;font-size:12px;color:#8a7a99;padding:6px 16px 28px;max-
   }
 })();
 </script>
+
 </body></html>
