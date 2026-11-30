@@ -559,25 +559,27 @@ URL:https://x.com/hiraeth_tokyo/status/2117965084173496362
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜「JAPAN IDOL SUPER LIVE」新宿摩天楼☆怪獣
- アンコール編＠新宿ReNY
+ アンコール編＠新宿ReNY（海寧らむお休み）
 DTSTART;TZID=Asia/Tokyo:20261130T161500
 DTEND;TZID=Asia/Tokyo:20261130T173500
-DTSTAMP:20261129T230000Z
+DTSTAMP:20261130T230000Z
 UID:hiraeth-17900@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 本人も出演を告知（11/29夜 16:15〜16:35 h
- ttps://x.com/KOHAKU_HIRAETH/status/2127068040366051386）・公式告知
- の本文・画像は個人名なし\n開場 12:00 / 開演 12:15（予定
- ）\nHIRAETH.Tokyo出番 16:15-16:35（11/26公式「出演時間変更」
- ・旧15:35-15:55）\n物販 16:45-17:35（A）（公式本文・公式タ
- イテ画像ともA。以前のB表記は誤り）\n指名入場特典: 
- 私物何でもサイン券＋20秒TikTok or 動画券＋3ポイント（1
- 1/28公式追加 https://x.com/hiraeth_tokyo/status/2126511414068011228）
- \n料金: 前方優先 5\,000円 / 一般 3\,000円（各D別）・当日
- 前方5\,500円/一般3\,500円・開演までの入場で500円OFF\nチ
- ケ発 11/19 22:00 https://t-dv.com/JAPANIDOLSUPERLIVE2026ShinjukuReNY\n
- 出演: 全28組\n出典: https://x.com/hiraeth_tokyo/status/2125920010535
- 420305 ／ 11/28再告知 https://x.com/hiraeth_tokyo/status/2126511414068
- 011228
+DESCRIPTION:海寧らむはスケジュールの都合でLIVE・特典会
+ お休み（11/30当日の公式 https://x.com/hiraeth_tokyo/status/212719
+ 0877613519210）\n💗姫咲: 本人も出演を告知（11/29夜 16:15〜
+ 16:35 https://x.com/KOHAKU_HIRAETH/status/2127068040366051386）・公式
+ 告知の本文・画像は個人名なし\n開場 12:00 / 開演 12:15（
+ 予定）\nHIRAETH.Tokyo出番 16:15-16:35（11/26公式「出演時間変
+ 更」・旧15:35-15:55）\n物販 16:45-17:35（A）（公式本文・公
+ 式タイテ画像ともA。以前のB表記は誤り）\n指名入場特
+ 典: 私物何でもサイン券＋20秒TikTok or 動画券＋3ポイン
+ ト（11/28公式追加 https://x.com/hiraeth_tokyo/status/212651141406801
+ 1228）\n料金: 前方優先 5\,000円 / 一般 3\,000円（各D別）・
+ 当日前方5\,500円/一般3\,500円・開演までの入場で500円OFF\
+ nチケ発 11/19 22:00 https://t-dv.com/JAPANIDOLSUPERLIVE2026ShinjukuReNY
+ \n出演: 全28組\n出典: https://x.com/hiraeth_tokyo/status/21259200105
+ 35420305 ／ 11/28再告知 https://x.com/hiraeth_tokyo/status/21265114140
+ 68011228
 LOCATION:新宿ReNY
 URL:https://x.com/hiraeth_tokyo/status/2125920010535420305
 END:VEVENT
@@ -647,7 +649,7 @@ SUMMARY:HIRAETH.Tokyo｜青葉咲來 生誕祭『19さい、もっと♡も
  っと♡アイドル！』
 DTSTART;TZID=Asia/Tokyo:20261206T163000
 DTEND;TZID=Asia/Tokyo:20261206T215500
-DTSTAMP:20261128T020000Z
+DTSTAMP:20261130T230000Z
 UID:hiraeth-17544@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 青葉咲來の生誕祭。公式告知に名前な
  し（本文・画像とも）\n※告知画像のHIRAETH.Tokyo写真は4
@@ -666,7 +668,10 @@ DESCRIPTION:💗姫咲: 青葉咲來の生誕祭。公式告知に名前な
  hop/ ／ 11/28公式 https://x.com/hiraeth_tokyo/status/212649192350671714
  4）\nチケット: https://livepocket.jp/e/sakiseitan2026\n出典: https:
  //x.com/hiraeth_tokyo/status/2123371943059652756（前回告知 https://x.
- com/hiraeth_tokyo/status/2116877930395791647）
+ com/hiraeth_tokyo/status/2116877930395791647）\n11/30再告知 https://x.
+ com/hiraeth_tokyo/status/2127349662457929961 （告知画像のHIRAETH.Tok
+ yo写真は7人に。タイテ変更なし）。姫咲こはく本人は
+ ファンへの返信で「日曜日待ってる！！」（11/30）
 LOCATION:中野坂上S.U.B
 URL:https://x.com/hiraeth_tokyo/status/2123371943059652756
 END:VEVENT
@@ -694,22 +699,22 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜「SHIBUYA KAWAII SUPER LIVE」渋谷リボンロ
  ード☆ショータイム編＠渋谷音楽堂
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-DTSTAMP:20261129T230000Z
+DTSTART;TZID=Asia/Tokyo:20261210T173500
+DTEND;TZID=Asia/Tokyo:20261210T175500
+DTSTAMP:20261130T230000Z
 UID:hiraeth-shibuyakawaii-20261210@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 主催フライヤー・TIGETは個人名なし（H
- IRAETH.Tokyo公式X告知待ち）\n開場 14:00 / 開演 14:30（予定
- ）\nHIRAETH.Tokyo出番は未発表（タイムテーブル未公開）\n
- 料金: 前方 4\,000円 / 一般 2\,500円（各D別）・当日+500円
- ・予約のみ当日払い\n予約 https://tiget.net/events/542913（11/2
- 9 22:00〜）\n出演: 全20組（主催: SUPER LIVE 2026実行委員会
- ）\n※公式サイトの12/10枠は「ライブ＠新宿」表記で、
- 同じ公演かは不明\n出典: TIGET https://tiget.net/events/542913 
- ／ 主催フライヤー（出演者 Re:17 公式X https://x.com/re17offi
- cial/status/2127034523766739232）
+DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
+ ）。本人はこの告知をリポスト（11/30）\n開場 14:00 / 開
+ 演 14:30（予定）\nHIRAETH.Tokyo出番 17:35-17:55\n物販 18:05-18:55
+ （A）\n料金: 前方 4\,000円 / 一般 2\,500円（各D別）・当日
+ +500円・予約のみ当日払い\n予約 https://tiget.net/events/542913
+ （11/29 22:00〜）\n出演: 全20組（主催: SUPER LIVE 2026実行委
+ 員会）\n※公式サイトの12/10は別に「ライブ＠新宿」枠
+ もあり（同じ公演かは不明）\n出典: 公式X https://x.com/hir
+ aeth_tokyo/status/2127346341340971063 ／ TIGET https://tiget.net/events/5
+ 42913
 LOCATION:渋谷音楽堂
-URL:https://tiget.net/events/542913
+URL:https://x.com/hiraeth_tokyo/status/2127346341340971063
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜ライブ＠新宿
@@ -813,19 +818,23 @@ LOCATION:大塚FUTURE:
 URL:https://x.com/hiraeth_tokyo/status/2125917278629970415
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HIRAETH.Tokyo｜ライブ＠新宿
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261114T230000Z
+SUMMARY:HIRAETH.Tokyo｜D Fes vol.6〜年末感謝祭！〜＠Zirco Tokyo
+DTSTART;TZID=Asia/Tokyo:20261221T204000
+DTEND;TZID=Asia/Tokyo:20261221T210500
+DTSTAMP:20261130T230000Z
 UID:hiraeth-site-20261221@hiraeth.tokyo
-DESCRIPTION:イベント: ライブ＠新宿\n種別: ライブ\n時刻
- は未発表のため終日予定で登録。\n出典: 公式サイト ht
- tps://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e6%96%b0%e
- 5%ae%bf-8/\n確度: 公式（詳細未発表の予定枠・2026-11-15確
- 認）\n場所: 新宿（会場名未発表）
-LOCATION:新宿（会場名未発表）
-URL:https://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e6%9
- 6%b0%e5%ae%bf-8/
+DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
+ ）。本人はこの告知をリポスト（11/30）\n開場 17:00 / 開
+ 演 17:15\nHIRAETH.Tokyo出番 20:40-21:05（トリ）\n終演後物販 21
+ :10-22:10\n料金: 前方 2\,500円 / 後方 1\,500円（別途1D・当日
+ 各+500円）\nチケ発 12/1 21:00〜12/20 23:59（TIGET https://tiget.ne
+ t/events/542100）\n出演: 全9組\nチェキプレゼント企画（各
+ グループのMC中に抽選）\n公式サイト12/21「ライブ＠新
+ 宿」枠に当たると思われる\n出典: 公式X https://x.com/hiraet
+ h_tokyo/status/2127356974191067367
+LOCATION:Zirco Tokyo（東京都新宿区歌舞伎町1-2-5 東陽ビルB2F
+ ）
+URL:https://x.com/hiraeth_tokyo/status/2127356974191067367
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜UK祭 -Xmas!-＠中野坂上S.U.B
