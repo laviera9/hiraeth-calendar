@@ -610,37 +610,42 @@ SUMMARY:HIRAETH.Tokyo｜FUTURE: SUPER LIVE（22色のスノードーム☆
  カーニバル編）
 DTSTART;TZID=Asia/Tokyo:20261203T180000
 DTEND;TZID=Asia/Tokyo:20261203T192000
-DTSTAMP:20261126T230000Z
+DTSTAMP:20261201T230000Z
 UID:hiraeth-site-20261203@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 公式告知に名前なし（11/26再告知の本
- 文・画像とも）\n開場 13:30 / 開演 13:45（予定）\nHIRAETH.To
- kyo出番 18:00-18:20（11/26公式「出演時間変更」・旧18:20-18:
- 40） / 物販 18:30-19:20（B）\n料金: 前方 4\,000円 / 一般 2\,50
- 0円（各D別）/ 当日+500円・予約のみ当日払い\n予約 https:
- //tiget.net/events/540363\n出演: 全22組（ヴィランの掟 / ぱふ
- ちゃーじ / Krays / オトメルキュール / いつだって青い春
- 。 / Re:17 / HyperMelty / ニコニコ♡SODA / ニコニコ♡PRINCESS /
-  マイナーガール / 大宮I☆DOLL / UP DANCE Lily / F!ORE / HIRAETH.
- Tokyo / BABY BLOOM / ニコニコ♡STARS / LAST PiECE / pureran story / 
- 可愛いって言わないと呪う！ / ESTLINK☆ / ニコニコ♡LOVE
- RS / Bunny La Crew）\n出典: https://x.com/hiraeth_tokyo/status/21259184
- 28146094573
+DESCRIPTION:💗姫咲: 本人も出演を告知（12/1「12月3日（木
+ ）大塚FUTURE で18:00から」）。公式告知は個人名なし\n開
+ 場 13:30 / 開演 13:45（予定）\nHIRAETH.Tokyo出番 18:00-18:20（11
+ /26公式「出演時間変更」・旧18:20-18:40） / 物販 18:30-19:20
+ （B）\n指名入場特典: 写メ券＋3ポイント（12/1公式追加
+ ）\n料金: 前方 4\,000円 / 一般 2\,500円（各D別）/ 当日+500
+ 円・予約のみ当日払い\n予約 https://tiget.net/events/540363\n
+ 出演: 全22組（ヴィランの掟 / ぱふちゃーじ / Krays / オ
+ トメルキュール / いつだって青い春。 / Re:17 / HyperMelty /
+  ニコニコ♡SODA / ニコニコ♡PRINCESS / マイナーガール / 
+ 大宮I☆DOLL / UP DANCE Lily / F!ORE / HIRAETH.Tokyo / BABY BLOOM / ニ
+ コニコ♡STARS / LAST PiECE / pureran story / 可愛いって言わな
+ いと呪う！ / ESTLINK☆ / ニコニコ♡LOVERS / Bunny La Crew）\n
+ 出典: https://x.com/hiraeth_tokyo/status/2125918428146094573
 LOCATION:大塚FUTURE:
 URL:https://x.com/hiraeth_tokyo/status/2125918428146094573
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜ハグフェス＠新宿DHNoA
-DTSTART;TZID=Asia/Tokyo:20261205T180000
-DTEND;TZID=Asia/Tokyo:20261205T182000
-DTSTAMP:20261127T230000Z
+DTSTART;TZID=Asia/Tokyo:20261205T180500
+DTEND;TZID=Asia/Tokyo:20261205T182500
+DTSTAMP:20261201T230000Z
 UID:hiraeth-site-20261205@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
- ）\n開場 10:50 / 開演 11:00\nHIRAETH.Tokyo出番 18:00-18:20 / 物販
-  18:30-19:30\n料金: 前方 2\,500円 / 後方 1\,500円（各＋D代）/
-  当日券+500円・再入場フリー\nチケ発 11/28 22:00\nチケッ
- ト: https://t-dv.com/huggfes\n出演: 全27組（フライヤー）\n出
- 典: https://x.com/hiraeth_tokyo/status/2126269548513149404（11/27公式
- 告知・フライヤー画像）\n確度: 公式
+ ）\n開場 10:50 / 開演 11:00\nHIRAETH.Tokyo出番 18:05-18:25（12/1
+ 公式「出演時間変更」・旧18:00-18:20） / 物販 18:35-19:35（
+ B）\n指名入場特典: 30秒トーク延長券＋10\,000円以上の購
+ 入で使える500円割引券（12/1公式追加）\n料金: 前方 2\,50
+ 0円 / 後方 1\,500円（各＋D代）/ 当日券+500円・再入場フ
+ リー\nチケ発 11/28 22:00\nチケット: https://t-dv.com/huggfes\n出
+ 演: 全27組（フライヤー）\n出典: https://x.com/hiraeth_tokyo/st
+ atus/2126269548513149404（11/27公式告知・フライヤー画像）／
+ https://x.com/hiraeth_tokyo/status/2127726907877630013（12/1再告知）\
+ n確度: 公式
 LOCATION:新宿DHNoA
 URL:https://x.com/hiraeth_tokyo/status/2126269548513149404
 END:VEVENT
