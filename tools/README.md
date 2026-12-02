@@ -20,3 +20,7 @@
 - ボタンを押すと確認ダイアログのあと、キャッシュ回避の再読み込みと、refresh ラベル付きの issue 作成画面を新しいタブで開く。GitHub で laviera9 としてサインインした状態で「Submit new issue」を押すと、Bot がひめ・公式のポストと公式サイトを読み直す。反映まで数分。
 - ホーム画面アプリの localStorage は iOS では Safari と別になることがある。アプリ側でもオーナー用 URL を一度開くか、オーナー用 URL を開いた状態でホーム画面に追加する（start_url にはキーを入れない。最近の iOS では、そのページから追加するとフラグが引き継がれることがある）。フラグを消すには「この端末のオーナー設定を解除」。
 - タイトル下に「最終更新 11/29(日) 2:31」のような日本時間を出す（write_build_version.py とページ内の build メタ）。↻・オーナーの「更新」・自動の新版チェックで再読み込みしたあとは、前回見た build（localStorage）と比べて「最新の内容に更新しました」か「すでに最新です」のトーストを約3秒出す。オーナーの「更新」では確認後に、GitHub送信で数分後に最終更新が変わる旨のトーストも出す。
+
+「更新」ボタンのワンタップ方式:
+- 初回だけ prompt で fine-grained PAT（laviera9/hiraeth-calendar のみ・Issues: Read and write のみ）を貼り付けると localStorage の hiraethCalendar.ghToken に保存される（リポジトリには置かない）。以降は「更新」→確認で GitHub API（POST /repos/laviera9/hiraeth-calendar/issues、タイトル「更新リクエスト」）を直接呼び、既存の refresh.yml がそのまま webhook を飛ばす。201 なら version.json を15秒おき最大約6分見て、最終更新が変われば再読み込みして既存の freshnessToast で知らせる。
+- 401/403/404 はトークンを削除して従来の issue 作成画面（ISSUE_URL）にフォールバック。ネットワークエラー・トークン未入力（キャンセル）も同様。「この端末のオーナー設定を解除」でトークンも削除。
