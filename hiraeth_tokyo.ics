@@ -898,19 +898,20 @@ URL:https://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e5%a
  4%a7%e5%a1%9a-3/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HIRAETH.Tokyo｜ライブ＠渋谷
+SUMMARY:HIRAETH.Tokyo｜POLAROID - EVE -＠SHIBUYA RING
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261114T230000Z
+DTSTAMP:20261203T230000Z
 UID:hiraeth-site-20261231@hiraeth.tokyo
-DESCRIPTION:イベント: ライブ＠渋谷\n種別: ライブ\n時刻
- は未発表のため終日予定で登録。\n出典: 公式サイト ht
- tps://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e6%b8%8b%e
- 8%b0%b7-5/\n確度: 公式（詳細未発表の予定枠・2026-11-15確
- 認）\n場所: 渋谷（会場名未発表）
-LOCATION:渋谷（会場名未発表）
-URL:https://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e6%b
- 8%8b%e8%b0%b7-5/
+DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
+ 。画像はグループ写真）\n開場 11:00 / 開演 11:15\nHIRAETH.To
+ kyo出番・物販は未定（12/3公式告知時点。終日予定で登
+ 録）\n料金: 一般 2\,026円（各種+1D代）\nチケ発 12/4(金) 21
+ :00〜 https://t-dv.com/261231_PE\n出演: 全23組\n公式サイト12/31
+ 「ライブ＠渋谷」枠の詳細\n出典: 公式X https://x.com/hiraet
+ h_tokyo/status/2128459239660179580
+LOCATION:SHIBUYA RING
+URL:https://x.com/hiraeth_tokyo/status/2128459239660179580
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜定期ライブ vol.42
