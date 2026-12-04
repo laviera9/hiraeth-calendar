@@ -709,28 +709,25 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜「SHIBUYA KAWAII SUPER LIVE」渋谷リボンロ
  ード☆ショータイム編＠渋谷音楽堂
-DTSTART;TZID=Asia/Tokyo:20261210T174500
-DTEND;TZID=Asia/Tokyo:20261210T180500
-DTSTAMP:20261202T230000Z
+DTSTART;TZID=Asia/Tokyo:20261210T175000
+DTEND;TZID=Asia/Tokyo:20261210T181000
+DTSTAMP:20261204T230000Z
 UID:hiraeth-shibuyakawaii-20261210@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
- ）。本人はこの告知をリポスト（11/30）\n開場 14:00 / 開
- 演 14:20（予定）（12/2公式X再告知・主催フライヤー・TIG
- ET・公式サイト）\nHIRAETH.Tokyo出番 17:45-18:05\n物販 18:20-19:
- 10（C）\n（12/2公式X「出演時間変更」再告知・公式サイ
- ト12/2更新と一致。11/30公式X告知の開演14:30・出番17:35-17
- :55・物販A（18:05-18:55）から変更）\n料金: 前方 4\,000円 / 
- 一般 2\,500円（各D別）・当日+500円・予約のみ当日払い\n
- 予約 https://tiget.net/events/542913（11/29 22:00〜）\n出演: 全22
- 組（主催フライヤー「22 ARTIST LINEUP」・公式サイト。サ
- イト見出しは23組／主催: SUPER LIVE 2026実行委員会）\n※
- 公式サイトの12/10は別に「ライブ＠新宿」枠もあり（同
- じ公演かは不明）\n出典: 公式X https://x.com/hiraeth_tokyo/stat
- us/2128081764178604208 （初回告知 https://x.com/hiraeth_tokyo/status/
- 2127346341340971063 ） ／ 公式サイト https://hiraeth.tokyo/event/20
- 26-12-10/ ／ TIGET https://tiget.net/events/542913
+ ）。本人はこの告知をリポスト（11/30）\n開場 13:55 / 開
+ 演 14:10（予定）（12/4公式X再告知の主催フライヤー・タ
+ イテ画像。公式サイトは14:00 / 14:20予定のまま）\nHIRAETH.
+ Tokyo出番 17:50-18:10\n物販 18:25-19:15（A）\n（12/4公式X「出
+ 演時間変更」再告知。以前: 12/2 出番17:45-18:05・物販C、1
+ 1/30 出番17:35-17:55・物販A）\n料金: 前方 4\,000円 / 一般 2\,
+ 500円（各D別）・当日+500円・予約のみ当日払い\n予約 htt
+ ps://tiget.net/events/542913（11/29 22:00〜）\n出演: 全23組（主
+ 催フライヤー「23 ARTIST LINEUP」）\n※公式サイトの12/10は
+ 別に「ライブ＠新宿」枠もあり（同じ公演かは不明）\n
+ 出典: 公式X https://x.com/hiraeth_tokyo/status/2128812849556492492 ／
+  公式サイト https://hiraeth.tokyo/event/2026-12-10/
 LOCATION:渋谷音楽堂
-URL:https://x.com/hiraeth_tokyo/status/2128081764178604208
+URL:https://x.com/hiraeth_tokyo/status/2128812849556492492
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜ライブ＠新宿
@@ -771,6 +768,24 @@ LOCATION:BUZZ music LABO Shinjuku
 URL:https://x.com/hiraeth_tokyo/status/2123770839762149680
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:HIRAETH.Tokyo｜Tune JACK vol.10＠中野坂上S.U.B Tokyo
+DTSTART;TZID=Asia/Tokyo:20261212T200000
+DTEND;TZID=Asia/Tokyo:20261212T202500
+DTSTAMP:20261204T230000Z
+UID:hiraeth-tunejack10-20261212@hiraeth.tokyo
+DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
+ ）。本人はこの告知をリポスト（12/4）\n開場 11:00 / 開
+ 演 11:25\nHIRAETH.Tokyo出番 20:00-20:25 / 終演後物販 21:00-22:00\n
+ 料金: 前方S 4\,000円 / 一般A 2\,500円 / 当日各+1\,000円（各1
+ D）\nチケット発売 12/4 20:00〜 https://t-dv.com/TuneJackvol10\n出
+ 演: 全22組（「汐音亜美奈」も個別名義で出演 12:15-12:40
+ ）\n同日 わんみゅー♡？（BUZZ music LABO Shinjuku 12:10-12:35
+ ）と2公演\n出典: 公式X https://x.com/hiraeth_tokyo/status/21288291
+ 69907957930 ／ 公式サイト https://hiraeth.tokyo/event/2026-12-12-2/
+LOCATION:中野坂上S.U.B Tokyo
+URL:https://x.com/hiraeth_tokyo/status/2128829169907957930
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜ライブ＠名古屋
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -789,15 +804,17 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜MERRY PARTY
 DTSTART;TZID=Asia/Tokyo:20261214T190000
 DTEND;TZID=Asia/Tokyo:20261214T192500
-DTSTAMP:20261109T230000Z
+DTSTAMP:20261204T230000Z
 UID:hiraeth-meripa-20261214@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 18:15 / 開
- 演 18:35\nHIRAETH.Tokyo出番 19:00-19:25 / 物販 19:40-20:40（並行B
- ）\n料金: 前方 2\,500円 / 通常 1\,500円 / 当日+500円（D代
- 別）\nチケット発売 11/10 22:30〜 https://ticketdive.com/event/ME
- RIPA_1214\n出典: https://x.com/hiraeth_tokyo/status/2119777033706160417
+DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 17:00 / 開演 
+ 17:20（12/4公式再告知のタイテ画像・公式サイト。11/9告
+ 知の18:15 / 18:35から変更）\nHIRAETH.Tokyo出番 19:00-19:25 / 物
+ 販 19:40-20:40（並行B）\n料金: 前方 2\,500円 / 通常 1\,500円 
+ / 当日+500円（D代別）\nチケット発売 11/10 22:30〜 https://t-
+ dv.com/MERIPA_1214\n出演: 全10組\n出典: 公式X https://x.com/hiraet
+ h_tokyo/status/2128836727041364291
 LOCATION:aube shibuya
-URL:https://x.com/hiraeth_tokyo/status/2119777033706160417
+URL:https://x.com/hiraeth_tokyo/status/2128836727041364291
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜BABBLY BUBBLY 和音ふれあ生誕LIVE2026
@@ -814,7 +831,7 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 17:30 / 開
  コワスレ / MYUZAI\n出典: https://x.com/hiraeth_tokyo/status/2122274
  615548690503（出番未定のため開場〜22:00で仮登録）
 LOCATION:BUZZ music LABO Shinjuku
-URL:https://x.com/hiraeth_tokyo/status/2122274615548690503
+URL:https://x.com/hiraeth_tokyo/status/2128814103741538798
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜IDOL Key Stage mini Vol.4〜X'mas Special〜＠大
@@ -834,6 +851,27 @@ LOCATION:大塚FUTURE:
 URL:https://x.com/hiraeth_tokyo/status/2125917278629970415
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:HIRAETH.Tokyo｜お散歩＆撮影会（クリスマスデートコ
+ ーデ）＠東京ミッドタウン日比谷
+DTSTART;TZID=Asia/Tokyo:20261220T110000
+DTEND;TZID=Asia/Tokyo:20261220T180000
+DTSTAMP:20261204T230000Z
+UID:hiraeth-satsuei-20261220@hiraeth.tokyo
+DESCRIPTION:💗姫咲: 参加（公式フライヤー掲載・LivePocket
+ に「こはく撮影枠」11:00〜17:50の7枠）。本人12/4「初め
+ ての撮影会キミにきてほしい」\n参加メンバー（フライ
+ ヤー）: 新愛ニア／青葉咲來／海寧らむ／稀月莉愛／風
+ 見える／真白ゆい／姫咲こはく／汐音亜美奈\n服装テー
+ マ: クリスマスデートコーデ\n各枠50分: ①11:00 ②12:00 ③
+ 13:00 ④14:00 ⑤15:00 ⑥16:00 ⑦17:00（日本時間）\n料金: 1枠1
+ 3\,000円（税込）\n受付: 東京ミッドタウン日比谷 メイン
+ エントランス前 日比谷ステップ広場\n予約: https://livepoc
+ ket.jp/e/1220hiraethsatuei（12/6(日)22:00〜12/20 11:00・先着）\n出
+ 典: 公式X https://x.com/hiraeth_tokyo/status/2128655529392128361
+LOCATION:東京ミッドタウン日比谷
+URL:https://x.com/hiraeth_tokyo/status/2128655529392128361
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜D Fes vol.6〜年末感謝祭！〜＠Zirco Tokyo
 DTSTART;TZID=Asia/Tokyo:20261221T204000
 DTEND;TZID=Asia/Tokyo:20261221T210500
@@ -845,12 +883,28 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  :10-22:10\n料金: 前方 2\,500円 / 後方 1\,500円（別途1D・当日
  各+500円）\nチケ発 12/1 21:00〜12/20 23:59（TIGET https://tiget.ne
  t/events/542100）\n出演: 全9組\nチェキプレゼント企画（各
- グループのMC中に抽選）\n公式サイト12/21「ライブ＠新
- 宿」枠に当たると思われる\n出典: 公式X https://x.com/hiraet
- h_tokyo/status/2127356974191067367
+ グループのMC中に抽選）\n公式サイトでは12/21に別枠「
+ ライブ＠新宿」も掲載（12/5確認・同じ公演かは不明）\
+ n出典: 公式X https://x.com/hiraeth_tokyo/status/2127356974191067367
 LOCATION:Zirco Tokyo（東京都新宿区歌舞伎町1-2-5 東陽ビルB2F
  ）
 URL:https://x.com/hiraeth_tokyo/status/2127356974191067367
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HIRAETH.Tokyo｜ライブ＠新宿
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+DTSTAMP:20261204T230000Z
+UID:hiraeth-site-shinjuku8-20261221@hiraeth.tokyo
+DESCRIPTION:イベント: ライブ＠新宿\n種別: ライブ\n時刻は
+ 未発表のため終日予定で登録。\n同日のD Fes vol.6（Zirco T
+ okyo）とは公式サイトで別掲（同じ公演かは不明）\n出
+ 典: 公式サイト https://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%
+ 96%ef%bc%a0%e6%96%b0%e5%ae%bf-8/\n確度: 公式（詳細未発表の予
+ 定枠・2026-12-05確認）
+LOCATION:新宿（会場名未発表）
+URL:https://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e6%96%
+ b0%e5%ae%bf-8/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜UK祭 -Xmas!-＠中野坂上S.U.B
