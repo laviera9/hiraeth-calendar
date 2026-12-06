@@ -1013,4 +1013,18 @@ LOCATION:恵比寿（会場名未発表）
 URL:https://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e6%8
  1%b5%e6%af%94%e5%af%bf/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HIRAETH.Tokyo｜クリスマスチェキ会
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20261206T230000Z
+UID:hiraeth-site-20261219-cheki@hiraeth.tokyo
+DESCRIPTION:イベント: クリスマスチェキ会\n時刻・会場・
+ 参加メンバーは未発表のため終日予定で登録。\n出典: 
+ 公式サイト https://hiraeth.tokyo/event/%e3%82%af%e3%83%aa%e3%82%b9%e3
+ %83%9e%e3%82%b9%e3%83%81%e3%82%a7%e3%82%ad%e4%bc%9a/\n確度: 公式（詳
+ 細未発表の予定枠・2026-12-07確認）
+URL:https://hiraeth.tokyo/event/%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%
+ b9%e3%83%81%e3%82%a7%e3%82%ad%e4%bc%9a/
+END:VEVENT
 END:VCALENDAR
