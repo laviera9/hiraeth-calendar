@@ -687,7 +687,7 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜FRONTIER IDOL SUMMIT＠Zirco Tokyo
 DTSTART;TZID=Asia/Tokyo:20261209T200000
 DTEND;TZID=Asia/Tokyo:20261209T202000
-DTSTAMP:20261202T105500Z
+DTSTAMP:20261207T230000Z
 UID:hiraeth-17795@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 公式告知に名前なし（11/28公式・12/2再
  告知の本文・画像とも）\n開場 17:00 / 開演 17:30（公式本
@@ -702,7 +702,9 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし（11/28公式・12/2再
  ット / SoRaLis / 撫子の音返し / 大スッキ♡新党！ / LAST Pi
  ECE\n出典: https://x.com/hiraeth_tokyo/status/2126602001568194840 ／ 12
  /2再告知 https://x.com/hiraeth_tokyo/status/2128070299954680004\n以前
- のLivePocket掲載は開演16:30
+ のLivePocket掲載は開演16:30\n指名入場特典: 集合写メ＋3pt
+ （12/7公式再告知で追加 https://x.com/hiraeth_tokyo/status/2129882
+ 175822770629 ）
 LOCATION:Zirco Tokyo
 URL:https://x.com/hiraeth_tokyo/status/2126602001568194840
 END:VEVENT
@@ -711,7 +713,7 @@ SUMMARY:HIRAETH.Tokyo｜「SHIBUYA KAWAII SUPER LIVE」渋谷リボンロ
  ード☆ショータイム編＠渋谷音楽堂
 DTSTART;TZID=Asia/Tokyo:20261210T175000
 DTEND;TZID=Asia/Tokyo:20261210T181000
-DTSTAMP:20261204T230000Z
+DTSTAMP:20261207T230000Z
 UID:hiraeth-shibuyakawaii-20261210@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  ）。本人はこの告知をリポスト（11/30）\n開場 13:55 / 開
@@ -725,7 +727,9 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  催フライヤー「23 ARTIST LINEUP」）\n※公式サイトの12/10は
  別に「ライブ＠新宿」枠もあり（同じ公演かは不明）\n
  出典: 公式X https://x.com/hiraeth_tokyo/status/2128812849556492492 ／
-  公式サイト https://hiraeth.tokyo/event/2026-12-10/
+  公式サイト https://hiraeth.tokyo/event/2026-12-10/\n指名入場特
+ 典: 写メ券＋3pt（12/7公式再告知で追加 https://x.com/hiraeth_
+ tokyo/status/2129893699169685613 ）
 LOCATION:渋谷音楽堂
 URL:https://x.com/hiraeth_tokyo/status/2128812849556492492
 END:VEVENT
@@ -771,7 +775,7 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜Tune JACK vol.10＠中野坂上S.U.B Tokyo
 DTSTART;TZID=Asia/Tokyo:20261212T200000
 DTEND;TZID=Asia/Tokyo:20261212T202500
-DTSTAMP:20261204T230000Z
+DTSTAMP:20261207T230000Z
 UID:hiraeth-tunejack10-20261212@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  ）。本人はこの告知をリポスト（12/4）\n開場 11:00 / 開
@@ -781,7 +785,9 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  演: 全22組（「汐音亜美奈」も個別名義で出演 12:15-12:40
  ）\n同日 わんみゅー♡？（BUZZ music LABO Shinjuku 12:10-12:35
  ）と2公演\n出典: 公式X https://x.com/hiraeth_tokyo/status/21288291
- 69907957930 ／ 公式サイト https://hiraeth.tokyo/event/2026-12-12-2/
+ 69907957930 ／ 公式サイト https://hiraeth.tokyo/event/2026-12-12-2/\
+ n指名入場特典: 20秒TikTok or 動画券（12/7公式再告知で追
+ 加 https://x.com/hiraeth_tokyo/status/2129901235075776731 ）
 LOCATION:中野坂上S.U.B Tokyo
 URL:https://x.com/hiraeth_tokyo/status/2128829169907957930
 END:VEVENT
@@ -804,7 +810,7 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜MERRY PARTY
 DTSTART;TZID=Asia/Tokyo:20261214T190000
 DTEND;TZID=Asia/Tokyo:20261214T192500
-DTSTAMP:20261204T230000Z
+DTSTAMP:20261207T230000Z
 UID:hiraeth-meripa-20261214@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 17:00 / 開演 
  17:20（12/4公式再告知のタイテ画像・公式サイト。11/9告
@@ -812,7 +818,9 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 17:00 / 開演
  販 19:40-20:40（並行B）\n料金: 前方 2\,500円 / 通常 1\,500円 
  / 当日+500円（D代別）\nチケット発売 11/10 22:30〜 https://t-
  dv.com/MERIPA_1214\n出演: 全10組\n出典: 公式X https://x.com/hiraet
- h_tokyo/status/2128836727041364291
+ h_tokyo/status/2128836727041364291\n指名入場特典: 集合写メ＋3pt
+ （12/7公式再告知で追加 https://x.com/hiraeth_tokyo/status/2129908
+ 803168575765 ）
 LOCATION:aube shibuya
 URL:https://x.com/hiraeth_tokyo/status/2128836727041364291
 END:VEVENT
@@ -1017,13 +1025,18 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜クリスマスチェキ会
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261206T230000Z
+DTSTAMP:20261207T230000Z
 UID:hiraeth-site-20261219-cheki@hiraeth.tokyo
-DESCRIPTION:イベント: クリスマスチェキ会\n時刻・会場・
- 参加メンバーは未発表のため終日予定で登録。\n出典: 
- 公式サイト https://hiraeth.tokyo/event/%e3%82%af%e3%83%aa%e3%82%b9%e3
- %83%9e%e3%82%b9%e3%83%81%e3%82%a7%e3%82%ad%e4%bc%9a/\n確度: 公式（詳
- 細未発表の予定枠・2026-12-07確認）
+DESCRIPTION:💗姫咲: 出演前提（休演の本人投稿なし）。本
+ 人は公式告知をリポスト（12/7）\nイベント: クリスマス
+ チェキ会（メンバーがサンタコスプレで登場・卒業メ
+ ンバー汐音亜美奈も特別参加）\n時刻・会場・参加メン
+ バーの詳細は未発表のため終日予定で登録（12/7公式X告
+ 知の本文に日時・会場の記載なし。日付は公式サイト
+ のイベント一覧による）。\n出典: 公式X https://x.com/hiraet
+ h_tokyo/status/2129742700001853604 ／ 公式サイト https://hiraeth.tok
+ yo/event/%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%81%e3%82%a7%e
+ 3%82%ad%e4%bc%9a/\n確度: 公式（詳細未発表・2026-12-08確認）
 URL:https://hiraeth.tokyo/event/%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%
  b9%e3%83%81%e3%82%a7%e3%82%ad%e4%bc%9a/
 END:VEVENT
