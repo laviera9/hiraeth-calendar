@@ -687,12 +687,15 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜FRONTIER IDOL SUMMIT＠Zirco Tokyo
 DTSTART;TZID=Asia/Tokyo:20261209T200000
 DTEND;TZID=Asia/Tokyo:20261209T202000
-DTSTAMP:20261207T230000Z
+DTSTAMP:20261208T230000Z
 UID:hiraeth-17795@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 公式告知に名前なし（11/28公式・12/2再
- 告知の本文・画像とも）\n開場 17:00 / 開演 17:30（公式本
- 文。フライヤーは「予定」）\nHIRAETH.Tokyo出番 20:00-20:20
- （11/28・12/2公式フライヤーのタイテ。12/2再告知でも変
+DESCRIPTION:💗姫咲: 本人12/8「明日見に来て」（出演予定
+ ・休演の投稿なし）。公式告知に名前なし（11/28公式・
+ 12/2再告知の本文・画像とも）\n⚠️青葉咲來は体調不
+ 良のためLIVE・特典会お休み（12/8公式 https://x.com/hiraeth_t
+ okyo/status/2130291539733852294 ）\n開場 17:00 / 開演 17:30（公式
+ 本文。フライヤーは「予定」）\nHIRAETH.Tokyo出番 20:00-20:2
+ 0（11/28・12/2公式フライヤーのタイテ。12/2再告知でも変
  更なし）\n物販 20:25-21:25（B）\n料金: 前方 3\,500円 / 一般
   2\,500円 / 当日+1\,000円（入場時別途1D）（12/2公式再告知
  の本文・新フライヤーとも一般2\,500円。11/28フライヤー
@@ -875,7 +878,8 @@ DESCRIPTION:💗姫咲: 参加（公式フライヤー掲載・LivePocket
  3\,000円（税込）\n受付: 東京ミッドタウン日比谷 メイン
  エントランス前 日比谷ステップ広場\n予約: https://livepoc
  ket.jp/e/1220hiraethsatuei（12/6(日)22:00〜12/20 11:00・先着）\n出
- 典: 公式X https://x.com/hiraeth_tokyo/status/2128655529392128361
+ 典: 公式X https://x.com/hiraeth_tokyo/status/2128655529392128361\n真
+ 白ゆい12/8「①～⑤部でお昼の時間があいてる」
 LOCATION:東京ミッドタウン日比谷
 URL:https://x.com/hiraeth_tokyo/status/2128655529392128361
 END:VEVENT
