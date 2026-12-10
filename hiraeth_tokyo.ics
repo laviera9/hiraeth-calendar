@@ -831,18 +831,22 @@ URL:https://x.com/hiraeth_tokyo/status/2128836727041364291
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜BABBLY BUBBLY 和音ふれあ生誕LIVE2026
-DTSTART;TZID=Asia/Tokyo:20261215T173000
-DTEND;TZID=Asia/Tokyo:20261215T220000
-DTSTAMP:20261116T230000Z
+DTSTART;TZID=Asia/Tokyo:20261215T192000
+DTEND;TZID=Asia/Tokyo:20261215T194000
+DTSTAMP:20261210T230000Z
 UID:hiraeth-bbohbl-20261215@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 17:30 / 開
- 演 18:00\nHIRAETH.Tokyo出番・物販: 未定\n料金: S(前方) 3\,500
- 円 / 一般(後方) 2\,500円 / 当日 S 4\,500円・一般 3\,500円（
- 各入場・再入場時1D別）\nチケット発売 11/16 20:00〜 https
- ://t-dv.com/bbohbl2026\n出演: BABBLY BUBBLY / ふれあ生誕コンテ
- ンツ / BANKURUWASE!! / HIRAETH.Tokyo / PrettyPretty / Margaret / ミヤ
- コワスレ / MYUZAI\n出典: https://x.com/hiraeth_tokyo/status/2122274
- 615548690503（出番未定のため開場〜22:00で仮登録）
+DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 17:30 / 開演 
+ 18:00\nHIRAETH.Tokyo出番 19:20-19:40（全8組中5番目）\n物販: 終
+ 演後物販 20:45-22:00（主催タイムテーブル）\n料金: S(前
+ 方) 3\,500円 / 一般(後方) 2\,500円 / 当日 S 4\,500円・一般 3\
+ ,500円（各入場・再入場時1D別）\nチケット発売 11/16 20:00
+ 〜 https://t-dv.com/bbohbl2026\n出演: BABBLY BUBBLY / ふれあ生誕
+ コンテンツ / BANKURUWASE!! / HIRAETH.Tokyo / PrettyPretty / Margaret 
+ / ミヤコワスレ / MYUZAI\n出典: https://x.com/hiraeth_tokyo/status/
+ 2122274615548690503／主催タイムテーブル https://x.com/babbly_bub
+ bly/status/2128442153215131991 ／公式サイト https://hiraeth.tokyo/ev
+ ent/2026-12-15/（12/11確認: LIVE 19:20-19:40・終演後物販〜22:00
+ ）
 LOCATION:BUZZ music LABO Shinjuku
 URL:https://x.com/hiraeth_tokyo/status/2128814103741538798
 END:VEVENT
@@ -926,12 +930,13 @@ DTSTART;TZID=Asia/Tokyo:20261226T112500
 DTEND;TZID=Asia/Tokyo:20261226T114500
 DTSTAMP:20261125T230000Z
 UID:hiraeth-ukfes-20261226@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 公式告知の本文に個人名なし（グル
- ープ出演）\n開場 10:55 / 開演 11:05\nHIRAETH.Tokyo出番 11:25-1
- 1:45\n物販 11:50-12:50（Bブース）\n料金: 前方S 3\,500円 / 一
- 般A 2\,500円 / 当日各+1\,000円（各1D）\nチケ発 11/25 23:00 ht
- tps://t-dv.com/uk_1226\n出演: 全21組\n出典: https://x.com/hiraeth_t
- okyo/status/2125552114017661220
+DESCRIPTION:💗姫咲: 公式告知の本文に個人名なし（グルー
+ プ出演）\n開場 10:55 / 開演 11:05\nHIRAETH.Tokyo出番 11:25-11:45
+ \n物販 11:50-12:50（Bブース）\n料金: 前方S 3\,500円 / 一般A 
+ 2\,500円 / 当日各+1\,000円（各1D）\nチケ発 11/25 23:00 https://
+ t-dv.com/uk_1226\n出演: 全21組（11/25告知。12/11確認の公式サ
+ イト出演者一覧は20組）\n出典: https://x.com/hiraeth_tokyo/stat
+ us/2125552114017661220
 LOCATION:中野坂上S.U.B
 URL:https://t-dv.com/uk_1226
 END:VEVENT
