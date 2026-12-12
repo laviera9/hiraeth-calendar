@@ -808,21 +808,18 @@ LOCATION:中野坂上S.U.B Tokyo
 URL:https://x.com/hiraeth_tokyo/status/2128829169907957930
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HIRAETH.Tokyo｜ライブ＠名古屋
+SUMMARY:【中止】HIRAETH.Tokyo｜ライブ＠名古屋
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261114T230000Z
+DTSTAMP:20261212T044500Z
 UID:hiraeth-17906@hiraeth.tokyo
-DESCRIPTION:イベント: ライブ＠名古屋\n場所: 名古屋（会場
- 名未発表）\n種別: ライブ\n時刻は未発表のため終日予
- 定で登録。\n出典: 公式サイト https://hiraeth.tokyo/event/%e3%8
- 3%a9%e3%82%a4%e3%83%96%e4%ba%88%e5%ae%9a-6/\n確度: 公式（詳細未発
- 表の予定枠）\n⚠️12/12確認: 公式サイトのイベント一
- 覧から消えています（中止・延期などの公式告知は未
- 確認）
+DESCRIPTION:⛔出演中止（公式12/12発表 https://x.com/hiraeth_tokyo/st
+ atus/2131554634313720080 ）\n交通手段の確保やメンバーのスケ
+ ジュール調整を直前まで続けたが、さまざまな事情を考
+ えて出演中止。\n場所: 名古屋（会場名未発表）
 LOCATION:名古屋（会場名未発表）
-URL:https://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%e4%ba%88%e5%a
- e%9a-6/
+URL:https://x.com/hiraeth_tokyo/status/2131554634313720080
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜MERRY PARTY
