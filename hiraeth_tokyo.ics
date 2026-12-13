@@ -843,7 +843,7 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜BABBLY BUBBLY 和音ふれあ生誕LIVE2026
 DTSTART;TZID=Asia/Tokyo:20261215T192000
 DTEND;TZID=Asia/Tokyo:20261215T194000
-DTSTAMP:20261210T230000Z
+DTSTAMP:20261213T230000Z
 UID:hiraeth-bbohbl-20261215@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 17:30 / 開演 
  18:00\nHIRAETH.Tokyo出番 19:20-19:40（全8組中5番目）\n物販: 終
@@ -856,24 +856,27 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 17:30 / 開演
  2122274615548690503／主催タイムテーブル https://x.com/babbly_bub
  bly/status/2128442153215131991 ／公式サイト https://hiraeth.tokyo/ev
  ent/2026-12-15/（12/11確認: LIVE 19:20-19:40・終演後物販〜22:00
- ）
+ ）\n指名入場特典: 写メ券+3ポイント（12/13公式再告知 ht
+ tps://x.com/hiraeth_tokyo/status/2131918898853564692 ）
 LOCATION:BUZZ music LABO Shinjuku
 URL:https://x.com/hiraeth_tokyo/status/2128814103741538798
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜IDOL Key Stage mini Vol.4〜X'mas Special〜＠大
  塚FUTURE:
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261126T230000Z
+DTSTART;TZID=Asia/Tokyo:20261219T142500
+DTEND;TZID=Asia/Tokyo:20261219T144500
+DTSTAMP:20261213T230000Z
 UID:hiraeth-17797@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
- ）\n開場 9:45 / 開演 10:00\nHIRAETH.Tokyo出番は未発表（タイ
- ムテーブル未公開のため終日予定で登録）\n料金: 前方
- エリア 5\,000円 / 一般エリア 3\,000円 / 女性 500円（各1D別
- ・当日各+500円・再入場可）\nチケット https://t-dv.com/idolk
- eystagemini_4\n出演: 全16組\n出典: https://x.com/hiraeth_tokyo/statu
- s/2125917278629970415
+ ）\n開場 9:45 / 開演 10:00\nHIRAETH.Tokyo出番 14:25-14:45（特典
+ 会 B 14:50-15:50・12/13公式再告知のタイムテーブル画像）\
+ n指名入場特典: 集合写メ+30秒トーク延長券（12/13追加）
+ \n料金: 前方エリア 5\,000円 / 一般エリア 3\,000円 / 女性 5
+ 00円（各1D別・当日各+500円・再入場可）\nチケット https:
+ //t-dv.com/idolkeystagemini_4\n出演: 全16組（タイムテーブル）
+ \n出典: https://x.com/hiraeth_tokyo/status/2125917278629970415 ／ https
+ ://x.com/hiraeth_tokyo/status/2132094803597037844
 LOCATION:大塚FUTURE:
 URL:https://x.com/hiraeth_tokyo/status/2125917278629970415
 END:VEVENT
@@ -903,7 +906,7 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜D Fes vol.6〜年末感謝祭！〜＠Zirco Tokyo
 DTSTART;TZID=Asia/Tokyo:20261221T204000
 DTEND;TZID=Asia/Tokyo:20261221T210500
-DTSTAMP:20261130T230000Z
+DTSTAMP:20261213T230000Z
 UID:hiraeth-site-20261221@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  ）。本人はこの告知をリポスト（11/30）\n開場 17:00 / 開
@@ -913,7 +916,10 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  t/events/542100）\n出演: 全9組\nチェキプレゼント企画（各
  グループのMC中に抽選）\n公式サイトでは12/21に別枠「
  ライブ＠新宿」も掲載（12/5確認・同じ公演かは不明）\
- n出典: 公式X https://x.com/hiraeth_tokyo/status/2127356974191067367
+ n出典: 公式X https://x.com/hiraeth_tokyo/status/2127356974191067367\n
+ 指名入場特典: 写メ券+30秒トーク延長券+3ポイント（12/1
+ 3公式再告知 https://x.com/hiraeth_tokyo/status/2131932121589587984 
+ ）
 LOCATION:Zirco Tokyo（東京都新宿区歌舞伎町1-2-5 東陽ビルB2F
  ）
 URL:https://x.com/hiraeth_tokyo/status/2127356974191067367
@@ -1063,22 +1069,20 @@ URL:https://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e6%8
  1%b5%e6%af%94%e5%af%bf/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HIRAETH.Tokyo｜クリスマスチェキ会
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261207T230000Z
+SUMMARY:HIRAETH.Tokyo｜クリスマスチェキ会＠新宿KSビル3階
+DTSTART;TZID=Asia/Tokyo:20261219T190000
+DTEND;TZID=Asia/Tokyo:20261219T200000
+DTSTAMP:20261213T230000Z
 UID:hiraeth-site-20261219-cheki@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 出演前提（休演の本人投稿なし）。本
- 人は公式告知をリポスト（12/7）\nイベント: クリスマス
- チェキ会（メンバーがサンタコスプレで登場・卒業メ
- ンバー汐音亜美奈も特別参加）\n時刻・会場・参加メン
- バーの詳細は未発表のため終日予定で登録（12/7公式X告
- 知の本文に日時・会場の記載なし。日付は公式サイト
- のイベント一覧による）。\n出典: 公式X https://x.com/hiraet
- h_tokyo/status/2129742700001853604 ／ 公式サイト https://hiraeth.tok
- yo/event/%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%81%e3%82%a7%e
- 3%82%ad%e4%bc%9a/\n確度: 公式（詳細未発表・2026-12-08確認）
-URL:https://hiraeth.tokyo/event/%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%
- b9%e3%83%81%e3%82%a7%e3%82%ad%e4%bc%9a/
+DESCRIPTION:💗姫咲: 出演前提（12/12公式再告知の画像に姫
+ 咲こはく掲載。休演の本人投稿なし）\nイベント: クリ
+ スマスチェキ会（全員がサンタ姿で登場・卒業メンバ
+ ー汐音亜美奈も特別参加）\n時間: 19:00〜20:00\n会場: 新
+ 宿KSビル3階（東京都新宿区歌舞伎町2丁目15-3）\n料金: 
+ 入場無料・ドリンク代なし\n出典: 公式X https://x.com/hiraet
+ h_tokyo/status/2131562178507579533 ／ https://x.com/hiraeth_tokyo/status/
+ 2129742700001853604
+URL:https://x.com/hiraeth_tokyo/status/2131562178507579533
+LOCATION:新宿KSビル3階（東京都新宿区歌舞伎町2丁目15-3）
 END:VEVENT
 END:VCALENDAR
