@@ -16,6 +16,161 @@ cfg = json.load(open(os.path.join(D, "overlay.json"), encoding="utf-8"))
 p = os.path.join(R, "index.html")
 s = open(p, encoding="utf-8").read()
 
+# ---------------------------------------------------------------------------
+# 1) 確認メモは新しい順に最大 MAX_CHECK_NOTES 件だけ残す（それ以外の古いメモ・過去の細かい記録は捨てる）
+# 2) ネガティブな情報（休養・活動休止・卒業/脱退・トラブル・払い戻し・体調不良など）は自動では公開しない。
+#    - NEG_DROP_RE にあたる文／項目は ページと .ics から外す
+#    - 体調不良 などの「理由」だけは削り、お休み（出欠）の事実は残す
+#    外したものは HELD として標準出力に出し、tools の外（hiraeth-calendar-refresh/held_negative.txt）に追記する。
+#    報告に必ず載せ、表示してよいかユーザーに確認すること（確認が取れるまで overlay.json / .ics / index.html に書かない）。
+# ---------------------------------------------------------------------------
+MAX_CHECK_NOTES = 3
+NEG_DROP_RE = re.compile(
+    r"休養|活動休止|活動休養|無期限|脱退|解雇|契約解除|トラブル|療養|返金|払い戻し|払戻|"
+    r"卒業(?!生|メンバー)|"
+    r"(?:咲來|ニア|らむ|莉愛|える|ゆい|こはく)(?:について)?のお知らせ"
+)
+NEG_REASON_SUBS = [
+    (re.compile(r"（体調不良）"), ""),
+    (re.compile(r"（体調回復）"), ""),
+    (re.compile(r"（体調不良・"), "（"),
+    (re.compile(r"体調不良(?:のため|の為|で)"), ""),
+    (re.compile(r"体調不良[・、]?"), ""),
+]
+HELD = []
+
+
+def _plain(x):
+    return re.sub(r"<[^>]+>", "", x)
+
+
+def neg_reason_strip(x, where):
+    y = x
+    for rx, rep_ in NEG_REASON_SUBS:
+        y = rx.sub(rep_, y)
+    if y != x:
+        HELD.append(f"理由のみ削除 [{where}] {_plain(x)[:120]}")
+    return y
+
+
+def neg_clean_segments(x, where, sep):
+    """sep で区切った項目のうち NEG_DROP_RE にあたるものを外す。"""
+    if not x:
+        return x
+    out = []
+    for seg in x.split(sep):
+        if NEG_DROP_RE.search(_plain(seg)):
+            HELD.append(f"非表示 [{where}] {_plain(seg).strip()[:160]}")
+            continue
+        out.append(seg)
+    return neg_reason_strip(sep.join(out), where)
+
+
+def neg_clean_banner(x, where):
+    # リンク見出しに該当語を含む <a> は外す
+    def drop_a(m):
+        if NEG_DROP_RE.search(m.group(2)):
+            HELD.append(f"非表示 [{where}] リンク: {m.group(2)[:60]}")
+            return ""
+        return m.group(0)
+
+    y = re.sub(r'(<a href="[^"]*">)([^<]*)(</a>)(／?)', drop_a, x)
+    parts = re.split(r"(?<=。)", y)
+    keep = []
+    for sent in parts:
+        if NEG_DROP_RE.search(_plain(sent)):
+            HELD.append(f"非表示 [{where}] {_plain(sent).strip()[:160]}")
+            continue
+        keep.append(sent)
+    y = "".join(keep)
+    y = re.sub(r"／\s*）", "）", y)
+    return neg_reason_strip(y, where)
+
+
+_banner = cfg["banner"]
+_kept, _n = [], 0
+for _i, _x in enumerate(_banner):
+    if "【確認日" in _x:
+        _n += 1
+        if _n <= MAX_CHECK_NOTES:
+            _kept.append(_x)
+    elif _i < 4 and (("【公式発表" in _x) or ("正式に発表" in _x) or ("正式発表" in _x)):
+        _kept.append(_x)
+_kept = [neg_clean_banner(x, "banner") for x in _kept]
+_ev_before = json.dumps(cfg["events"], ensure_ascii=False)
+for _k, _v in cfg["events"].items():
+    _id = _k.rsplit("/", 1)[-1]
+    if _v.get("dt"):
+        _v["dt"] = neg_clean_segments(_v["dt"], "event " + _id + " dt", "｜")
+    if _v.get("new"):
+        _v["new"] = neg_clean_segments(_v["new"], "event " + _id + " new", "｜")
+    if _v.get("hime"):
+        _v["hime"] = neg_clean_segments(_v["hime"], "event " + _id + " hime", "｜")
+if _kept != _banner or json.dumps(cfg["events"], ensure_ascii=False) != _ev_before:
+    cfg["banner"] = _kept
+    with open(os.path.join(D, "overlay.json"), "w", encoding="utf-8") as _f:
+        _f.write(json.dumps(cfg, ensure_ascii=False, indent=2))
+    print(f"overlay.json を整理しました（確認メモ最大{MAX_CHECK_NOTES}件・ネガティブ情報の除外）")
+
+
+def _fold(line):
+    out, cur, n = [], "", 0
+    for ch in line:
+        b = len(ch.encode("utf-8"))
+        lim = 75 if not out else 74
+        if n + b > lim:
+            out.append(cur)
+            cur, n = "", 0
+        cur += ch
+        n += b
+    out.append(cur)
+    return "\n ".join(out)
+
+
+def clean_ics():
+    ip = os.path.join(R, "hiraeth_tokyo.ics")
+    if not os.path.exists(ip):
+        return
+    txt = open(ip, encoding="utf-8").read()
+    chunks = re.split(r"(?m)^(?=BEGIN:VEVENT)", txt)
+    changed = False
+    res = []
+    for ch in chunks:
+        mm = re.search(r"DESCRIPTION:.*\n(?: .*\n)*", ch)
+        if mm:
+            unf = re.sub(r"\n ", "", mm.group(0).rstrip("\n"))
+            body = unf[len("DESCRIPTION:") :]
+            uid = re.search(r"UID:(.*)", ch)
+            where = "ics " + (uid.group(1) if uid else "?")
+            lines = body.split("\\n")
+            kept = []
+            for ln in lines:
+                if NEG_DROP_RE.search(ln):
+                    HELD.append(f"非表示 [{where}] {ln.strip()[:160]}")
+                    continue
+                kept.append(ln)
+            nb = neg_reason_strip("\\n".join(kept), where)
+            if nb != body:
+                ch = ch.replace(mm.group(0), _fold("DESCRIPTION:" + nb) + "\n")
+                changed = True
+        res.append(ch)
+    if changed:
+        open(ip, "w", encoding="utf-8").write("".join(res))
+
+
+clean_ics()
+if HELD:
+    print("HELD（ネガティブ情報の自動非表示。報告に載せてユーザーに表示可否を確認する）:")
+    for _h in HELD:
+        print("  HELD", _h)
+    try:
+        from datetime import datetime
+
+        with open(os.path.join(os.path.dirname(R), "hiraeth-calendar-refresh", "held_negative.txt"), "a", encoding="utf-8") as _f:
+            _f.write(f"## {datetime.now().isoformat(timespec='seconds')}\n" + "\n".join(HELD) + "\n")
+    except Exception as _e:  # noqa
+        print("held_negative.txt に書けませんでした:", _e)
+
 s = re.sub(r"<!--HO-->.*?<!--/HO-->", "", s, flags=re.S)
 
 e = html.escape
