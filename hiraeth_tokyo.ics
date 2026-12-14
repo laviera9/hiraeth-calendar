@@ -837,7 +837,7 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 17:00 / 開演
  （12/7公式再告知で追加 https://x.com/hiraeth_tokyo/status/2129908
  803168575765 ）
 LOCATION:aube shibuya
-URL:https://x.com/hiraeth_tokyo/status/2128836727041364291
+URL:https://x.com/hiraeth_tokyo/status/2129908803168575765
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜BABBLY BUBBLY 和音ふれあ生誕LIVE2026
@@ -859,7 +859,7 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし\n開場 17:30 / 開演
  ）\n指名入場特典: 写メ券+3ポイント（12/13公式再告知 ht
  tps://x.com/hiraeth_tokyo/status/2131918898853564692 ）
 LOCATION:BUZZ music LABO Shinjuku
-URL:https://x.com/hiraeth_tokyo/status/2128814103741538798
+URL:https://x.com/hiraeth_tokyo/status/2131918898853564692
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜IDOL Key Stage mini Vol.4〜X'mas Special〜＠大
@@ -878,7 +878,7 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  \n出典: https://x.com/hiraeth_tokyo/status/2125917278629970415 ／ https
  ://x.com/hiraeth_tokyo/status/2132094803597037844
 LOCATION:大塚FUTURE:
-URL:https://x.com/hiraeth_tokyo/status/2125917278629970415
+URL:https://x.com/hiraeth_tokyo/status/2132094803597037844
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜お散歩＆撮影会（クリスマスデートコ
@@ -922,7 +922,7 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  ）
 LOCATION:Zirco Tokyo（東京都新宿区歌舞伎町1-2-5 東陽ビルB2F
  ）
-URL:https://x.com/hiraeth_tokyo/status/2127356974191067367
+URL:https://x.com/hiraeth_tokyo/status/2131932121589587984
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜ライブ＠新宿
@@ -961,17 +961,19 @@ SUMMARY:HIRAETH.Tokyo｜RoadrinkBar（ロードリンクバー）＠GOTANDA
   G3
 DTSTART;TZID=Asia/Tokyo:20261229T194500
 DTEND;TZID=Asia/Tokyo:20261229T212000
-DTSTAMP:20261211T230000Z
+DTSTAMP:20261214T030000Z
 UID:hiraeth-roadrinkbar-20261229@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
- 。フライヤーはグループ写真）\n開場 15:00 / 開演 15:15\nH
- IRAETH.Tokyo出番 19:45-20:05 / 物販 20:20-21:20（B）\n料金: 前方
- S 3\,500円 / 一般A 2\,000円 / 当日+1\,000円（各1D）\n予約: htt
- ps://ticketdive.com/event/uk_1229 （チケ発 12/12(土) 21:00）\n出演
- : 全19組\n出典: 公式X https://x.com/hiraeth_tokyo/status/21313583551
- 59670900 ／ 公式サイト https://hiraeth.tokyo/event/2026-12-29/
+ 。フライヤーはグループ写真）\n開場 14:40 / 開演 14:55（
+ 12/12公式再告知で15:00/15:15から変更）\nHIRAETH.Tokyo出番 19:
+ 45-20:05 / 物販 20:20-21:20（B）\n料金: 前方S 3\,500円 / 一般A 
+ 2\,000円 / 当日+1\,000円（各1D）\n予約: https://ticketdive.com/ev
+ ent/uk_1229 （チケ発 12/12(土) 21:00）\n出演: 全19組\n出典: 
+ 公式X https://x.com/hiraeth_tokyo/status/2131680248659865895（12/12再
+ 告知。初告知 https://x.com/hiraeth_tokyo/status/2131358355159670900
+ ） ／ 公式サイト https://hiraeth.tokyo/event/2026-12-29/
 LOCATION:GOTANDA G3
-URL:https://x.com/hiraeth_tokyo/status/2131358355159670900
+URL:https://x.com/hiraeth_tokyo/status/2131680248659865895
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜ライブ＠大塚
@@ -1020,7 +1022,7 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  ・開演・料金・全23組は変わらず、HIRAETH.Tokyo出番は本
  文に記載なし
 LOCATION:SHIBUYA RING
-URL:https://x.com/hiraeth_tokyo/status/2128459239660179580
+URL:https://x.com/hiraeth_tokyo/status/2131355153836245199
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜定期ライブ vol.42

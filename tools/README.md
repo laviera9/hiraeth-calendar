@@ -24,3 +24,9 @@
 「更新」ボタンのワンタップ方式:
 - 初回だけ prompt で fine-grained PAT（laviera9/hiraeth-calendar のみ・Issues: Read and write のみ）を貼り付けると localStorage の hiraethCalendar.ghToken に保存される（リポジトリには置かない）。以降は「更新」→確認で GitHub API（POST /repos/laviera9/hiraeth-calendar/issues、タイトル「更新リクエスト」）を直接呼び、既存の refresh.yml がそのまま webhook を飛ばす。201 なら version.json を15秒おき最大約6分見て、最終更新が変われば再読み込みして既存の freshnessToast で知らせる。
 - 401/403/404 はトークンを削除して従来の issue 作成画面（ISSUE_URL）にフォールバック。ネットワークエラー・トークン未入力（キャンセル）も同様。「この端末のオーナー設定を解除」でトークンも削除。
+
+各日付のタイトル（<a class="ev">）のリンク先は、そのイベントについての最新の公式X（@hiraeth_tokyo）ポストにする:
+- 公式が「情報更新のため再度の告知」「出演時間変更」「指名入場特典追加」などで同じイベントを再告知したら、tools/overlay.json の events[元のhref(キー)] に "link": "https://x.com/hiraeth_tokyo/status/最新ID" を足す／書き換える。キー（最初に載せたポストURL）は変えない。hime_overlay.py がキーで <a class="ev"> を見つけ、href を link に差し替え、元のキーは data-base 属性に残す（冪等。次回以降 link を更新しても同じイベントに当たる）。
+- 最新ポストは @hiraeth_tokyo の投稿一覧から、イベント名・日付が同じもののうち一番新しいもの（引用・リポストだけで内容が増えないものは除く。お礼＋「次のライブ」だけの投稿もリンクには使わない）。画像（フライヤー・タイムテーブル）で開場/開演・出番が変わっていないかも見る。変わっていたら dt の開場/開演も直す。
+- hime_overlay.py を実行したとき "NEWER?" と出たら、そのイベントの dt/new に今のリンクより新しい公式ポストURLが書かれている（＝link の更新漏れ）。過去の日付の分は無視してよい。
+- .ics も同様に、公式Xのポストを URL にしているイベントは URL: 行を最新ポストに合わせる（チケットURLを URL にしているイベントはそのまま）。

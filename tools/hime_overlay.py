@@ -171,14 +171,34 @@ if folded:
 ban += "</div><!--/HO-->"
 s = s.replace("<nav>", ban + "<nav>", 1)
 
+OFFICIAL_ST = re.compile(r"https://x\.com/hiraeth_tokyo/status/(\d+)")
+
+
+def latest_link(href, v):
+    """タイトルのリンク先 = そのイベントについての最新の公式Xポスト。
+    overlay.json の events[キー]["link"] に最新ポストURLを書く（キーは元のhrefのまま変えない）。
+    link が無ければキーのまま。dt / new に、いまのリンクより新しい @hiraeth_tokyo のポストURLが
+    書かれている場合は NEWER? と警告するので、そのイベントの link を更新するか確認すること。"""
+    link = v.get("link") or href
+    m0 = OFFICIAL_ST.fullmatch(link)
+    cur = int(m0.group(1)) if m0 else 0
+    for field in ("dt", "new"):
+        for mm in OFFICIAL_ST.finditer(v.get(field) or ""):
+            if int(mm.group(1)) > cur:
+                print("NEWER?", href.rsplit("/", 1)[-1], "mentions", mm.group(1), "newer than link", link.rsplit("/", 1)[-1])
+                break
+    return link
+
+
 for href, v in cfg["events"].items():
+    link = latest_link(href, v)
+    # 元のhref（キー）のまま、または前回このスクリプトが差し替えた href（data-base がキー）の <a class="ev"> を探す
     pat = re.compile(
-        r'(<a class="ev[^"]*)("\s+href="' + re.escape(href) + r'"[^>]*>)(.*?)(</a>)',
+        r'(<a class="ev[^"]*)"\s+href="(?:' + re.escape(href) + r'"|[^"]*"\s+data-base="' + re.escape(href) + r'")([^>]*>)(.*?)(</a>)',
         re.S,
     )
 
     def rep(m, v=v):
-        cls = m.group(1) + (" star" if v.get("star") else "")
         body = m.group(3)
         more = []
 
@@ -213,11 +233,15 @@ for href, v in cfg["events"].items():
                 body = re.sub(r'(<span class="ic)', details_html(more) + r"\1", body, count=1)
             else:
                 body += details_html(more)
-        return cls + m.group(2) + body + m.group(4)
+        head = m.group(1) + (" star" if v.get("star") else "")
+        attr = f'" href="{link}"' + (f' data-base="{href}"' if link != href else "")
+        return head + attr + m.group(2) + body + m.group(4)
 
     s, n = pat.subn(rep, s)
     if n == 0:
         print("WARN not found", href)
+    elif link != href:
+        print("link", href.rsplit("/", 1)[-1], "->", link.rsplit("/", 1)[-1])
 
 s = s.replace(" star star", " star")
 open(p, "w", encoding="utf-8").write(s)
