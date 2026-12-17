@@ -1087,4 +1087,23 @@ DESCRIPTION:💗姫咲: 出演前提（12/12公式再告知の画像に姫
 URL:https://x.com/hiraeth_tokyo/status/2131562178507579533
 LOCATION:新宿KSビル3階（東京都新宿区歌舞伎町2丁目15-3）
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HIRAETH.Tokyo｜オンライン特典会（配信・チェキ郵送
+ ）
+DTSTART;TZID=Asia/Tokyo:20261231T200000
+DTEND;TZID=Asia/Tokyo:20261231T200000
+DTSTAMP:20261217T230000Z
+UID:hiraeth-online-20261231@hiraeth.tokyo
+DESCRIPTION:💗姫咲: 本人12/17「ひめ初めてのオンライン特
+ 典会なの」と引用投稿（参加予定・本人発言 https://x.com
+ /KOHAKU_HIRAETH/status/2133555959528296526）\n配信スタート: 12/31(
+ 木) 20:00ごろ（終了時刻・配信URLは未発表）\n内容: 配信
+ 中にチェキを撮影＆記入して自宅へ郵送\nテーマ: 2026年
+ 自分が最も輝いた服装（告知画像）\n購入: 公式BASE https
+ ://hiraethtokyo.base.shop/ （入金が済んでいないと撮影・発
+ 送されない）\n出典: 公式X https://x.com/hiraeth_tokyo/status/213
+ 3555315828281403
+URL:https://x.com/hiraeth_tokyo/status/2133555315828281403
+LOCATION:オンライン配信
+END:VEVENT
 END:VCALENDAR
