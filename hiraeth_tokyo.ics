@@ -1007,22 +1007,13 @@ URL:https://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e5%a
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜POLAROID - EVE -＠SHIBUYA RING
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261203T230000Z
+DTSTART;TZID=Asia/Tokyo:20261231T142000
+DTEND;TZID=Asia/Tokyo:20261231T144000
+DTSTAMP:20261218T230000Z
 UID:hiraeth-site-20261231@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
- 。画像はグループ写真）\n開場 11:00 / 開演 11:15\nHIRAETH.To
- kyo出番・物販は未定（12/3公式告知時点。終日予定で登
- 録）\n料金: 一般 2\,026円（各種+1D代）\nチケ発 12/4(金) 21
- :00〜 https://t-dv.com/261231_PE\n出演: 全23組\n公式サイト12/31
- 「ライブ＠渋谷」枠の詳細\n出典: 公式X https://x.com/hiraet
- h_tokyo/status/2128459239660179580\n12/11公式再告知（情報更新の
- ため https://x.com/hiraeth_tokyo/status/2131355153836245199 ）: 開場
- ・開演・料金・全23組は変わらず、HIRAETH.Tokyo出番は本
- 文に記載なし
+DESCRIPTION:💗姫咲: 出演前提（本人12/18に12/18公式再告知をリポスト。休演の本人投稿なし）\n開場 11:00 / 開演 11:15\nHIRAETH.Tokyo出番 14:20-14:40 / 物販 14:45-15:45（並行A）\n料金: 一般 2\,026円（各種+1D代）\nチケ発 12/4(金) 21:00〜 https://t-dv.com/261231_PE\n出演: 全24組（追加出演: Re:IDOL）\n公式サイト12/31「ライブ＠渋谷」枠の詳細\n出典: 12/18公式再告知 https://x.com/hiraeth_tokyo/status/2133895080301793569
 LOCATION:SHIBUYA RING
-URL:https://x.com/hiraeth_tokyo/status/2131355153836245199
+URL:https://x.com/hiraeth_tokyo/status/2133895080301793569
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜定期ライブ vol.42
