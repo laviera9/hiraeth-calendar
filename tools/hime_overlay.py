@@ -39,6 +39,11 @@ NEG_REASON_SUBS = [
     (re.compile(r"体調不良(?:のため|の為|で)"), ""),
     (re.compile(r"体調不良[・、]?"), ""),
 ]
+# ユーザーが表示を承認した「理由」付きの記載は削らない（完全一致の文言のみ）。
+# 2026-12-19: 風見えるの体調不良によるお休み（公式12/19）は忠広さんが「理由載せていいよー」と承認。
+APPROVED_REASON_TEXTS = [
+    "風見えるは体調不良のためお休み（公式12/19",
+]
 HELD = []
 
 
@@ -48,8 +53,16 @@ def _plain(x):
 
 def neg_reason_strip(x, where):
     y = x
+    saved = []
+    for i, a in enumerate(APPROVED_REASON_TEXTS):
+        if a in y:
+            tok = "\x00APPROVED%d\x00" % i
+            y = y.replace(a, tok)
+            saved.append((tok, a))
     for rx, rep_ in NEG_REASON_SUBS:
         y = rx.sub(rep_, y)
+    for tok, a in saved:
+        y = y.replace(tok, a)
     if y != x:
         HELD.append(f"理由のみ削除 [{where}] {_plain(x)[:120]}")
     return y
