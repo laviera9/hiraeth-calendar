@@ -876,11 +876,12 @@ DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも
  00円（各1D別・当日各+500円・再入場可）\nチケット https:
  //t-dv.com/idolkeystagemini_4\n出演: 全16組（タイムテーブル）
  \n⚠️風見えるは体調不良のためお休み（公式12/19 https:
- //x.com/hiraeth_tokyo/status/2134091348789911632 ）\n出典: https://x.co
- m/hiraeth_tokyo/status/2125917278629970415 ／ https://x.com/hiraeth_tokyo
- /status/2132094803597037844
+ //x.com/hiraeth_tokyo/status/2134091348789911632 ）\n⚠️新愛ニア
+ はお休み（公式12/19 https://x.com/hiraeth_tokyo/status/213413226042
+ 0874677 ）\n出典: https://x.com/hiraeth_tokyo/status/212591727862997041
+ 5 ／ https://x.com/hiraeth_tokyo/status/2132094803597037844
 LOCATION:大塚FUTURE:
-URL:https://x.com/hiraeth_tokyo/status/2134091348789911632
+URL:https://x.com/hiraeth_tokyo/status/2134132260420874677
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜お散歩＆撮影会（クリスマスデートコ
@@ -1076,9 +1077,11 @@ DESCRIPTION:💗姫咲: 出演前提（12/12公式再告知の画像に姫
  宿KSビル3階（東京都新宿区歌舞伎町2丁目15-3）\n料金: 
  入場無料・ドリンク代なし\n⚠️風見えるは体調不良の
  ためお休み（公式12/19 https://x.com/hiraeth_tokyo/status/213409134
- 8789911632 ）\n出典: 公式X https://x.com/hiraeth_tokyo/status/2131562
- 178507579533 ／ https://x.com/hiraeth_tokyo/status/2129742700001853604
-URL:https://x.com/hiraeth_tokyo/status/2134091348789911632
+ 8789911632 ）\n⚠️新愛ニアはお休み（公式12/19 https://x.com
+ /hiraeth_tokyo/status/2134132260420874677 ）\n出典: 公式X https://x.c
+ om/hiraeth_tokyo/status/2131562178507579533 ／ https://x.com/hiraeth_toky
+ o/status/2129742700001853604
+URL:https://x.com/hiraeth_tokyo/status/2134132260420874677
 LOCATION:新宿KSビル3階（東京都新宿区歌舞伎町2丁目15-3）
 END:VEVENT
 BEGIN:VEVENT
@@ -1099,5 +1102,25 @@ DESCRIPTION:💗姫咲: 本人12/17「ひめ初めてのオンライン特
  3555315828281403
 URL:https://x.com/hiraeth_tokyo/status/2133555315828281403
 LOCATION:オンライン配信
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HIRAETH.Tokyo｜天使に成長〜咲音いろは生誕祭2027〜
+ ＠秋葉原Venus
+DTSTART;TZID=Asia/Tokyo:20270206T104000
+DTEND;TZID=Asia/Tokyo:20270206T110000
+DTSTAMP:20261219T185500Z
+UID:hiraeth-20270206-akihabara-venus@hiraeth.tokyo
+DESCRIPTION:💗姫咲: 出演予定（本人12/19「咲音いろはさん
+ の生誕祭に出演させていただきます」と引用投稿・本
+ 人発言 https://x.com/KOHAKU_HIRAETH/status/2134284433180258757 ）\n開
+ 場 10:40 / 開演 11:00（告知画像・TIGET）\nHIRAETH.Tokyo出番 
+ 未定 / 物販 未定\n料金: 一般 2\,400円 / 前方 3\,900円 / プ
+ レミアム 10\,000円（各+1D 600円）\n予約: https://tiget.net/even
+ ts/548108 （チケ発 12/21 20:00〜）\n出演: HIRAETH.Tokyo / 星野
+ かりん(約束のプロローグ) / 瞬きのネビュラ / 夜明けの
+ 女神 / 空色Glitter\n出典: 公式X https://x.com/hiraeth_tokyo/status
+ /2134253300845596801
+LOCATION:秋葉原Venus
+URL:https://x.com/hiraeth_tokyo/status/2134253300845596801
 END:VEVENT
 END:VCALENDAR
