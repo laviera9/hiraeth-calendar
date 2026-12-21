@@ -891,7 +891,7 @@ DTSTART;TZID=Asia/Tokyo:20261220T110000
 DTEND;TZID=Asia/Tokyo:20261220T180000
 DTSTAMP:20261204T230000Z
 UID:hiraeth-satsuei-20261220@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 参加（公式フライヤー掲載・LivePocket\n新愛ニア・風見えるはお休み（予約分は後日へ延期・本人12/20）
+DESCRIPTION:💗姫咲: 参加（公式フライヤー掲載・LivePocket
  に「こはく撮影枠」11:00〜17:50の7枠）。本人12/4「初め
  ての撮影会キミにきてほしい」\n参加メンバー（フライ
  ヤー）: 新愛ニア／青葉咲來／海寧らむ／稀月莉愛／風
@@ -900,9 +900,14 @@ DESCRIPTION:💗姫咲: 参加（公式フライヤー掲載・LivePocket\n新�
  13:00 ④14:00 ⑤15:00 ⑥16:00 ⑦17:00（日本時間）\n料金: 1枠1
  3\,000円（税込）\n受付: 東京ミッドタウン日比谷 メイン
  エントランス前 日比谷ステップ広場\n予約: https://livepoc
- ket.jp/e/1220hiraethsatuei（12/6(日)22:00〜12/20 11:00・先着）\n出
- 典: 公式X https://x.com/hiraeth_tokyo/status/2128655529392128361\n真
- 白ゆい12/8「①～⑤部でお昼の時間があいてる」
+ ket.jp/e/1220hiraethsatuei（12/6(日)22:00〜12/20 11:00・先着）\n新
+ 愛ニアはお休み（体調が良くならなかったため・本人12
+ /20 https://x.com/NIA_HIRAETH/status/2134468581962526921 ）\n風見える
+ はお休み（体調が悪化してしまい、回復までに時間が
+ かかりそうとのこと・本人12/20 https://x.com/ERU_HIRAETH/status
+ /2134472392802271300 ）\n予約分は後日へ延期\n出典: 公式X htt
+ ps://x.com/hiraeth_tokyo/status/2128655529392128361\n真白ゆい12/8「
+ ①～⑤部でお昼の時間があいてる」
 LOCATION:東京ミッドタウン日比谷
 URL:https://x.com/hiraeth_tokyo/status/2128655529392128361
 END:VEVENT
@@ -912,21 +917,24 @@ DTSTART;TZID=Asia/Tokyo:20261221T204000
 DTEND;TZID=Asia/Tokyo:20261221T210500
 DTSTAMP:20261213T230000Z
 UID:hiraeth-site-20261221@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 公式告知に名前なし（本文・画像とも\n💗姫咲こはく: 出演予定（本人12/20夜引用 https://x.com/KOHAKU_HIRAETH/status/2134656451209834542）
- ）。本人はこの告知をリポスト（11/30）\n開場 17:00 / 開
- 演 17:15\nHIRAETH.Tokyo出番 20:40-21:05（トリ）\n終演後物販 21
- :10-22:10\n料金: 前方 2\,500円 / 後方 1\,500円（別途1D・当日
- 各+500円）\nチケ発 12/1 21:00〜12/20 23:59（TIGET https://tiget.ne
- t/events/542100）\n出演: 全9組\nチェキプレゼント企画（各
- グループのMC中に抽選）\n公式サイトでは12/21に別枠「
- ライブ＠新宿」も掲載（12/5確認・同じ公演かは不明）\
- n出典: 公式X https://x.com/hiraeth_tokyo/status/2127356974191067367\n
- 指名入場特典: 写メ券+30秒トーク延長券+3ポイント（12/1
- 3公式再告知 https://x.com/hiraeth_tokyo/status/2131932121589587984 
- ）
+DESCRIPTION:💗姫咲こはく: 出演予定（本人12/20夜引用 https:
+ //x.com/KOHAKU_HIRAETH/status/2134656451209834542）\n公式告知に名
+ 前なし（本文・画像とも）。本人はこの告知をリポス
+ ト（11/30）\n開場 17:00 / 開演 17:15\nHIRAETH.Tokyo出番 20:40-21:
+ 05（トリ）\n終演後物販 21:10-22:10\n料金: 前方 2\,500円 / 
+ 後方 1\,500円（別途1D・当日各+500円）\nチケ発 12/1 21:00〜
+ 12/20 23:59（TIGET https://tiget.net/events/542100）\n出演: 全9組\n
+ チェキプレゼント企画（各グループのMC中に抽選）\n公
+ 式サイトでは12/21に別枠「ライブ＠新宿」も掲載（12/5
+ 確認・同じ公演かは不明）\n⚠️新愛ニア・風見えるは
+ 体調不良の為、LIVE・特典会お休み（公式12/21 https://x.com
+ /hiraeth_tokyo/status/2134822203564920962 ）\n出典: 公式X https://x.c
+ om/hiraeth_tokyo/status/2127356974191067367\n指名入場特典: 写メ券
+ +30秒トーク延長券+3ポイント（12/13公式再告知 https://x.co
+ m/hiraeth_tokyo/status/2131932121589587984 ）
 LOCATION:Zirco Tokyo（東京都新宿区歌舞伎町1-2-5 東陽ビルB2F
  ）
-URL:https://x.com/hiraeth_tokyo/status/2131932121589587984
+URL:https://x.com/hiraeth_tokyo/status/2134822203564920962
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜ライブ＠新宿
