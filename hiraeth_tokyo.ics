@@ -969,6 +969,27 @@ LOCATION:中野坂上S.U.B
 URL:https://t-dv.com/uk_1226
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:HIRAETH.Tokyo｜シグナルフェスタ-年忘れSP-＠新宿DHNoA
+DTSTART;TZID=Asia/Tokyo:20261226T142000
+DTEND;TZID=Asia/Tokyo:20261226T144000
+DTSTAMP:20261221T133500Z
+UID:hiraeth-signalfesta-20261226@hiraeth.tokyo
+DESCRIPTION:💗姫咲: 公式告知に個人名なし（本人が12/21 19:
+ 33初告知をリポスト https://x.com/KOHAKU_HIRAETH/status/21349616484
+ 90483989）\n開場 9:40 / 開演 10:00（12/21 19:49公式再告知で10:
+ 00/10:20から変更）\nHIRAETH.Tokyo出番 14:20-14:40\n物販 14:50-16:
+ 00（※公式12/21再告知本文は「E」、添付タイムテーブル
+ 画像は「特典会B」とブース表記に食い違いあり）\n料
+ 金: 優先エリア 2\,500円 / 一般 500円 / 当日各+500円（要1D
+ ・特典会が別会場の為再入場フリー／STARTまでの入場で
+ 500円キャッシュバック）\n予約: TicketDive https://ticketdive.c
+ om/event/Signal1226 （チケ発 12/21 22:30〜）\n出演: 全28組\n出
+ 典: 公式X 12/21再告知 https://x.com/hiraeth_tokyo/status/21349645921
+ 11456291
+LOCATION:新宿DHNoA
+URL:https://x.com/hiraeth_tokyo/status/2134964592111456291
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜RoadrinkBar（ロードリンクバー）＠GOTANDA
   G3
 DTSTART;TZID=Asia/Tokyo:20261229T194500
@@ -988,19 +1009,37 @@ LOCATION:GOTANDA G3
 URL:https://x.com/hiraeth_tokyo/status/2131680248659865895
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HIRAETH.Tokyo｜ライブ＠大塚
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261114T230000Z
+SUMMARY:HIRAETH.Tokyo｜「FUTURE: SUPER LIVE」氷のオルゴール☆モ
+ ーニングパーク編＠大塚FUTURE:
+DTSTART;TZID=Asia/Tokyo:20261227T083000
+DTEND;TZID=Asia/Tokyo:20261227T084500
+DTSTAMP:20261221T133500Z
 UID:hiraeth-site-20261227@hiraeth.tokyo
-DESCRIPTION:イベント: ライブ＠大塚\n種別: ライブ\n時刻
- は未発表のため終日予定で登録。\n出典: 公式サイト ht
- tps://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e5%a4%a7%e
- 5%a1%9a-2/\n確度: 公式（詳細未発表の予定枠・2026-11-15確
- 認）\n場所: 大塚（会場名未発表）
-LOCATION:大塚（会場名未発表）
-URL:https://hiraeth.tokyo/event/%e3%83%a9%e3%82%a4%e3%83%96%ef%bc%a0%e5%a
- 4%a7%e5%a1%9a-2/
+DESCRIPTION:開場 8:15 / 開演 8:30（予定）\nHIRAETH.Tokyo出番 8:30
+ -8:45（トッパー）\n物販 8:55-9:45（A）\n料金: 前方 4\,500円
+  / 一般 3\,000円（各D別・当日500円UP・予約のみ当日払い
+ ／早割: 9:00までの入場で500円OFF）\n予約: TIGET https://tiget
+ .net/events/548968 （チケ発 12/21 22:00〜）\n出演: 全45組（主
+ 催: SUPER LIVE 2026実行委員会）\n出典: 公式X 12/21 https://x.co
+ m/hiraeth_tokyo/status/2134962821872189616
+LOCATION:大塚FUTURE:
+URL:https://x.com/hiraeth_tokyo/status/2134962821872189616
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HIRAETH.Tokyo｜Lなんフェスタ-年忘れSP-＠新宿DHNoA
+DTSTART;TZID=Asia/Tokyo:20261227T134500
+DTEND;TZID=Asia/Tokyo:20261227T140500
+DTSTAMP:20261221T133500Z
+UID:hiraeth-lnanfesta-20261227@hiraeth.tokyo
+DESCRIPTION:開場 9:00 / 開演 9:20\nHIRAETH.Tokyo出番 13:45-14:05\n物
+ 販 14:15-15:25（B）\n料金: 優先エリア 2\,500円 / 一般 500円 
+ / 当日各+500円（要1D・再入場フリー／ライブスタート時
+ 間までの入場で500円キャッシュバック）\n予約: TicketDive
+  https://ticketdive.com/event/lnanfesta1227 （チケ発 12/21 23:00〜）
+ \n出演: 全33組\n出典: 公式X 12/21 https://x.com/hiraeth_tokyo/stat
+ us/2134974666934747453
+LOCATION:新宿DHNoA（新宿区歌舞伎町1-14-7 ハヤシビル3F）
+URL:https://x.com/hiraeth_tokyo/status/2134974666934747453
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜ライブ＠大塚
