@@ -1011,19 +1011,21 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜「FUTURE: SUPER LIVE」氷のオルゴール☆モ
  ーニングパーク編＠大塚FUTURE:
-DTSTART;TZID=Asia/Tokyo:20261227T083000
-DTEND;TZID=Asia/Tokyo:20261227T084500
-DTSTAMP:20261221T133500Z
+DTSTART;TZID=Asia/Tokyo:20261227T090000
+DTEND;TZID=Asia/Tokyo:20261227T091500
+DTSTAMP:20261223T123500Z
 UID:hiraeth-site-20261227@hiraeth.tokyo
-DESCRIPTION:開場 8:15 / 開演 8:30（予定）\nHIRAETH.Tokyo出番 8:30
- -8:45（トッパー）\n物販 8:55-9:45（A）\n料金: 前方 4\,500円
-  / 一般 3\,000円（各D別・当日500円UP・予約のみ当日払い
- ／早割: 9:00までの入場で500円OFF）\n予約: TIGET https://tiget
- .net/events/548968 （チケ発 12/21 22:00〜）\n出演: 全45組（主
- 催: SUPER LIVE 2026実行委員会）\n出典: 公式X 12/21 https://x.co
- m/hiraeth_tokyo/status/2134962821872189616
+DESCRIPTION:開場 8:45 / 開演 9:00（予定）\nHIRAETH.Tokyo出番 9:00
+ -9:15（トッパー）\n物販 9:20-10:10（A）\n料金: 前方 4\,500
+ 円 / 一般 3\,000円（各D別・当日500円UP・予約のみ当日払
+ い／※早割条件に食い違いあり：公式X・公式HP「9:00ま
+ で500円OFF」・フライヤー画像「9:30まで500円OFF」）\n予
+ 約: TIGET https://tiget.net/events/548968 （チケ発 12/21 22:00〜）\
+ n出演: 全43組（主催: SUPER LIVE 2026実行委員会）\n※12/21告
+ 知（出番8:30-8:45）から12/23公式再告知で時間変更\n出典:
+  公式X 12/23 https://x.com/hiraeth_tokyo/status/2135525804880580692
 LOCATION:大塚FUTURE:
-URL:https://x.com/hiraeth_tokyo/status/2134962821872189616
+URL:https://x.com/hiraeth_tokyo/status/2135525804880580692
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜Lなんフェスタ-年忘れSP-＠新宿DHNoA
@@ -1044,19 +1046,21 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜「FUTURE: SUPER LIVE」大晦日イヴ☆雪空の
  観覧車編＠大塚FUTURE:
-DTSTART;TZID=Asia/Tokyo:20261230T173000
-DTEND;TZID=Asia/Tokyo:20261230T175000
-DTSTAMP:20261222T230500Z
+DTSTART;TZID=Asia/Tokyo:20261230T175500
+DTEND;TZID=Asia/Tokyo:20261230T181500
+DTSTAMP:20261223T123500Z
 UID:hiraeth-site-20261230@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 出演前提（公式サイトに個人名なし。
- 休演の本人投稿なし）\n開場 12:20 / 開演 12:40予定\nHIRAETH
- .Tokyo出番 17:30-17:50 / 物販 18:00-18:50（C）\n料金: 前方 4\,50
- 0円 / 一般 3\,000円（各D別・当日500円UP・予約のみ当日払
- い／早割：開演までの入場で500円OFF）\n出演: 全24組\nチ
- ケット: https://tiget.net/events/549301 （※12/23朝時点で未公
- 開）\n出典: 公式サイト https://hiraeth.tokyo/event/2026-12-30/
+DESCRIPTION:💗姫咲: 出演前提（公式告知に個人名なし。休
+ 演の本人投稿なし）\n開場 12:30 / 開演 13:00（予定）\nHIRA
+ ETH.Tokyo出番 17:55-18:15 / 物販 18:25-19:15（C）\n料金: 前方 4\
+ ,500円 / 一般 3\,000円（各D別・当日500円UP・予約のみ当日
+ 払い／早割：開演までの入場で500円OFF）\n出演: 全22組
+ （主催: SUPER LIVE 2026実行委員会）\n予約: TIGET https://tiget.
+ net/events/549301 （チケ発 12/23 22:00〜）\n※12/23朝時点の旧
+ 表記（出番17:30-17:50）から12/23公式X告知で時間変更\n出
+ 典: 公式X 12/23 https://x.com/hiraeth_tokyo/status/2135571094711279915
 LOCATION:大塚FUTURE:
-URL:https://hiraeth.tokyo/event/2026-12-30/
+URL:https://x.com/hiraeth_tokyo/status/2135571094711279915
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜POLAROID - EVE -＠SHIBUYA RING
