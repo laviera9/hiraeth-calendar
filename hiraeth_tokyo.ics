@@ -1177,4 +1177,24 @@ DESCRIPTION:💗姫咲: 出演予定（本人12/19「咲音いろはさん
 LOCATION:秋葉原Venus
 URL:https://x.com/hiraeth_tokyo/status/2134253300845596801
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HIRAETH.Tokyo｜新愛ニア 卒業ライブ＠中野坂上S.U.B
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+DTSTAMP:20261224T134500Z
+UID:hiraeth-20270109-nia-graduation@hiraeth.tokyo
+DESCRIPTION:💗姫咲: 出演前提（本人12/22に公式告知をリポ
+ スト。休演の本人投稿なし https://x.com/KOHAKU_HIRAETH/status/2
+ 135217505354616879 ）\n開場 16:00以降（予定） / 開演 16:00以
+ 降（予定）（公式X・フライヤー画像）\nHIRAETH.Tokyo出番 
+ 未定（夜帯） / 物販 未定（夜帯）\n料金: 前方 5\,000円 /
+  一般 3\,000円 / 当日+1\,000円（各D別）\n予約: LivePocket http
+ s://livepocket.jp/e/niania2027-1-9 （チケ発 12/22(火) 22:30〜）\n
+ 出演: HIRAETH.Tokyo\n※LivePocketのチケットページでは開演
+ 時間 16:30 と表示（公式X・フライヤーは開場・開演とも
+ 16:00以降（予定））\n出典: 公式X 12/22 https://x.com/hiraeth_to
+ kyo/status/2135216256693186789
+LOCATION:中野坂上S.U.B
+URL:https://x.com/hiraeth_tokyo/status/2135216256693186789
+END:VEVENT
 END:VCALENDAR

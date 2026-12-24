@@ -55,6 +55,9 @@ APPROVED_REASON_TEXTS = [
     # 2026-12-21: 公式12/21「新愛ニア」「風見える」は体調不良の為、12/21 D Fes のLIVE・特典会お休み。上記承認により理由も表示。
     "新愛ニア・風見えるは体調不良の為",
 ]
+# 2026-12-24: 1/9(土)「新愛ニア 卒業ライブ」は忠広さんが「1/9のライブ反映されてないので反映をお願い」と反映を依頼したため、
+# イベント名としての「卒業ライブ」表記は残す（それ以外の卒業関連の記載は従来どおり非表示）。
+APPROVED_KEEP_RE = re.compile(r"新愛ニア ?卒業ライブ")
 HELD = []
 
 
@@ -85,7 +88,7 @@ def neg_clean_segments(x, where, sep):
         return x
     out = []
     for seg in x.split(sep):
-        if NEG_DROP_RE.search(_plain(seg)):
+        if NEG_DROP_RE.search(_plain(seg)) and not APPROVED_KEEP_RE.search(_plain(seg)):
             HELD.append(f"非表示 [{where}] {_plain(seg).strip()[:160]}")
             continue
         out.append(seg)
@@ -95,7 +98,7 @@ def neg_clean_segments(x, where, sep):
 def neg_clean_banner(x, where):
     # リンク見出しに該当語を含む <a> は外す
     def drop_a(m):
-        if NEG_DROP_RE.search(m.group(2)):
+        if NEG_DROP_RE.search(m.group(2)) and not APPROVED_KEEP_RE.search(m.group(2)):
             HELD.append(f"非表示 [{where}] リンク: {m.group(2)[:60]}")
             return ""
         return m.group(0)
@@ -104,7 +107,7 @@ def neg_clean_banner(x, where):
     parts = re.split(r"(?<=。)", y)
     keep = []
     for sent in parts:
-        if NEG_DROP_RE.search(_plain(sent)):
+        if NEG_DROP_RE.search(_plain(sent)) and not APPROVED_KEEP_RE.search(_plain(sent)):
             HELD.append(f"非表示 [{where}] {_plain(sent).strip()[:160]}")
             continue
         keep.append(sent)
@@ -171,7 +174,7 @@ def clean_ics():
             lines = body.split("\\n")
             kept = []
             for ln in lines:
-                if NEG_DROP_RE.search(ln):
+                if NEG_DROP_RE.search(ln) and not APPROVED_KEEP_RE.search(ln):
                     HELD.append(f"非表示 [{where}] {ln.strip()[:160]}")
                     continue
                 kept.append(ln)
