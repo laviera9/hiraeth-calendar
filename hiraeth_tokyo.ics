@@ -956,17 +956,11 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜UK祭 -Xmas!-＠中野坂上S.U.B
 DTSTART;TZID=Asia/Tokyo:20261226T112500
 DTEND;TZID=Asia/Tokyo:20261226T114500
-DTSTAMP:20261125T230000Z
+DTSTAMP:20261224T230500Z
 UID:hiraeth-ukfes-20261226@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 公式告知の本文に個人名なし（グルー
- プ出演）\n開場 10:55 / 開演 11:05\nHIRAETH.Tokyo出番 11:25-11:45
- \n物販 11:50-12:50（Bブース）\n料金: 前方S 3\,500円 / 一般A 
- 2\,500円 / 当日各+1\,000円（各1D）\nチケ発 11/25 23:00 https://
- t-dv.com/uk_1226\n出演: 全21組（11/25告知。12/11確認の公式サ
- イト出演者一覧は20組）\n出典: https://x.com/hiraeth_tokyo/stat
- us/2125552114017661220
+DESCRIPTION:💗姫咲: 出演前提・サンタ姿で登場（本人12/24引用「26日さんたさん！！！！／ニーハイさんたっ！！／キミにプレゼントをお届けしに行きます」 https://x.com/KOHAKU_HIRAETH/status/2136065360923361711 ）\n🎅各メンバーがサンタ姿で登場（12/24公式告知）\n開場 10:55 / 開演 11:05\nHIRAETH.Tokyo出番 11:25-11:45\n物販 11:50-12:50（Bブース）\n料金: 前方S 3\,500円 / 一般A 2\,500円 / 当日各+1\,000円（各1D）\nチケ発 11/25 23:00 https://t-dv.com/uk_1226\n出演: 全20組（12/24公式告知・タイテ画像・公式サイト。11/25初告知時は21組）\n出典: https://x.com/hiraeth_tokyo/status/2136064598893859043
 LOCATION:中野坂上S.U.B
-URL:https://t-dv.com/uk_1226
+URL:https://x.com/hiraeth_tokyo/status/2136064598893859043
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜シグナルフェスタ-年忘れSP-＠新宿DHNoA
