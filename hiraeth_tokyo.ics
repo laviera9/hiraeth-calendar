@@ -956,32 +956,42 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜UK祭 -Xmas!-＠中野坂上S.U.B
 DTSTART;TZID=Asia/Tokyo:20261226T112500
 DTEND;TZID=Asia/Tokyo:20261226T114500
-DTSTAMP:20261224T230500Z
+DTSTAMP:20261225T120500Z
 UID:hiraeth-ukfes-20261226@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 出演前提・サンタ姿で登場（本人12/24引用「26日さんたさん！！！！／ニーハイさんたっ！！／キミにプレゼントをお届けしに行きます」 https://x.com/KOHAKU_HIRAETH/status/2136065360923361711 ）\n🎅各メンバーがサンタ姿で登場（12/24公式告知）\n開場 10:55 / 開演 11:05\nHIRAETH.Tokyo出番 11:25-11:45\n物販 11:50-12:50（Bブース）\n料金: 前方S 3\,500円 / 一般A 2\,500円 / 当日各+1\,000円（各1D）\nチケ発 11/25 23:00 https://t-dv.com/uk_1226\n出演: 全20組（12/24公式告知・タイテ画像・公式サイト。11/25初告知時は21組）\n出典: https://x.com/hiraeth_tokyo/status/2136064598893859043
+DESCRIPTION:💗姫咲: 出演前提・サンタ姿で登場（本人12/24
+ 引用「26日さんたさん！！！！／ニーハイさんたっ！！
+ ／キミにプレゼントをお届けしに行きます」 https://x.com
+ /KOHAKU_HIRAETH/status/2136065360923361711 ）\n🎅各メンバーがサ
+ ンタ姿で登場（12/24公式告知）\n🎁指名特典: 【写メ券
+ 】\n🔥12/26 2回し特典: 【チェキ券】+【私物なんでもサ
+ イン券】\n開場 10:55 / 開演 11:05\nHIRAETH.Tokyo出番 11:25-11:45
+ \n物販 11:50-12:50（Bブース）\n料金: 前方S 3\,500円 / 一般A 
+ 2\,500円 / 当日各+1\,000円（各1D）\nチケ発 11/25 23:00 https://
+ t-dv.com/uk_1226\n出演: 全20組\n出典: 公式X 12/25 https://x.com/hi
+ raeth_tokyo/status/2136418612240150839
 LOCATION:中野坂上S.U.B
-URL:https://x.com/hiraeth_tokyo/status/2136064598893859043
+URL:https://x.com/hiraeth_tokyo/status/2136418612240150839
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜シグナルフェスタ-年忘れSP-＠新宿DHNoA
 DTSTART;TZID=Asia/Tokyo:20261226T142000
 DTEND;TZID=Asia/Tokyo:20261226T144000
-DTSTAMP:20261221T133500Z
+DTSTAMP:20261225T120500Z
 UID:hiraeth-signalfesta-20261226@hiraeth.tokyo
-DESCRIPTION:💗姫咲: 公式告知に個人名なし（本人が12/21 19:
- 33初告知をリポスト https://x.com/KOHAKU_HIRAETH/status/21349616484
- 90483989）\n開場 9:40 / 開演 10:00（12/21 19:49公式再告知で10:
- 00/10:20から変更）\nHIRAETH.Tokyo出番 14:20-14:40\n物販 14:50-16:
- 00（※公式12/21再告知本文は「E」、添付タイムテーブル
+DESCRIPTION:💗姫咲: 出演前提（本人が12/25指名特典追加告
+ 知をリポスト https://x.com/KOHAKU_HIRAETH/status/2136293711097278500
+  ）\n🎁指名特典: 【30秒トーク延長券】\n🔥12/26 2回し
+ 特典: 【チェキ券】+【私物なんでもサイン券】\n開場 9:
+ 40 / 開演 10:00\nHIRAETH.Tokyo出番 14:20-14:40\n物販 14:50-16:00（
+ ※公式本文・公式サイトは「E」、添付タイムテーブル
  画像は「特典会B」とブース表記に食い違いあり）\n料
  金: 優先エリア 2\,500円 / 一般 500円 / 当日各+500円（要1D
  ・特典会が別会場の為再入場フリー／STARTまでの入場で
  500円キャッシュバック）\n予約: TicketDive https://ticketdive.c
  om/event/Signal1226 （チケ発 12/21 22:30〜）\n出演: 全28組\n出
- 典: 公式X 12/21再告知 https://x.com/hiraeth_tokyo/status/21349645921
- 11456291
+ 典: 公式X 12/25 https://x.com/hiraeth_tokyo/status/2136418612240150839
 LOCATION:新宿DHNoA
-URL:https://x.com/hiraeth_tokyo/status/2134964592111456291
+URL:https://x.com/hiraeth_tokyo/status/2136418612240150839
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜RoadrinkBar（ロードリンクバー）＠GOTANDA
@@ -1005,56 +1015,79 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜「FUTURE: SUPER LIVE」氷のオルゴール☆モ
  ーニングパーク編＠大塚FUTURE:
-DTSTART;TZID=Asia/Tokyo:20261227T090000
-DTEND;TZID=Asia/Tokyo:20261227T091500
-DTSTAMP:20261223T123500Z
+DTSTART;TZID=Asia/Tokyo:20261227T084500
+DTEND;TZID=Asia/Tokyo:20261227T090000
+DTSTAMP:20261225T120500Z
 UID:hiraeth-site-20261227@hiraeth.tokyo
-DESCRIPTION:開場 8:45 / 開演 9:00（予定）\nHIRAETH.Tokyo出番 9:00
- -9:15（トッパー）\n物販 9:20-10:10（A）\n料金: 前方 4\,500
- 円 / 一般 3\,000円（各D別・当日500円UP・予約のみ当日払
- い／※早割条件に食い違いあり：公式X・公式HP「9:00ま
- で500円OFF」・フライヤー画像「9:30まで500円OFF」）\n予
- 約: TIGET https://tiget.net/events/548968 （チケ発 12/21 22:00〜）\
- n出演: 全43組（主催: SUPER LIVE 2026実行委員会）\n※12/21告
- 知（出番8:30-8:45）から12/23公式再告知で時間変更\n出典:
-  公式X 12/23 https://x.com/hiraeth_tokyo/status/2135525804880580692
+DESCRIPTION:💗姫咲: 出演前提（本人が12/25指名特典追加告
+ 知をリポスト https://x.com/KOHAKU_HIRAETH/status/2136297433433067883
+  ）\n🎁指名特典: 【写メ券】\n開場 8:30 / 開演 8:45（予
+ 定）\nHIRAETH.Tokyo出番 8:45-9:00（トッパー）\n物販 9:05-9:55
+ （会場内A）\n料金: 前方 4\,500円 / 一般 3\,000円（各D別・
+ 当日500円UP・予約のみ当日払い／早割：9:00までのご入
+ 場で500円OFF）\n予約: TIGET https://tiget.net/events/548968 （チ
+ ケ発 12/21 22:00〜）\n出演: 全44組（主催: SUPER LIVE 2026実行
+ 委員会）\n※12/23告知（出番9:00-9:15）から12/25公式再告
+ 知で時間変更\n出典: 公式X 12/25 https://x.com/hiraeth_tokyo/stat
+ us/2136415934420279746
 LOCATION:大塚FUTURE:
-URL:https://x.com/hiraeth_tokyo/status/2135525804880580692
+URL:https://x.com/hiraeth_tokyo/status/2136415934420279746
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜Lなんフェスタ-年忘れSP-＠新宿DHNoA
 DTSTART;TZID=Asia/Tokyo:20261227T134500
 DTEND;TZID=Asia/Tokyo:20261227T140500
-DTSTAMP:20261221T133500Z
+DTSTAMP:20261225T120500Z
 UID:hiraeth-lnanfesta-20261227@hiraeth.tokyo
-DESCRIPTION:開場 9:00 / 開演 9:20\nHIRAETH.Tokyo出番 13:45-14:05\n物
- 販 14:15-15:25（B）\n料金: 優先エリア 2\,500円 / 一般 500円 
- / 当日各+500円（要1D・再入場フリー／ライブスタート時
- 間までの入場で500円キャッシュバック）\n予約: TicketDive
-  https://ticketdive.com/event/lnanfesta1227 （チケ発 12/21 23:00〜）
- \n出演: 全33組\n出典: 公式X 12/21 https://x.com/hiraeth_tokyo/stat
- us/2134974666934747453
+DESCRIPTION:💗姫咲: 出演前提（本人が12/25指名特典追加告
+ 知をリポスト https://x.com/KOHAKU_HIRAETH/status/2136296011832418456
+  ）\n🎁指名特典: 【集合写メ】+【20秒Tiktok or 動画券】\
+ n開場 9:00 / 開演 9:20\nHIRAETH.Tokyo出番 13:45-14:05\n物販 14:15-
+ 15:25（B）\n料金: 優先エリア 2\,500円 / 一般 500円 / 当日
+ 各+500円（要1D・再入場フリー／ライブスタート時間ま
+ での入場で500円キャッシュバック）\n予約: TicketDive https
+ ://ticketdive.com/event/lnanfesta1227 （チケ発 12/21 23:00〜）\n出
+ 演: 全33組\n出典: 公式X 12/25 https://x.com/hiraeth_tokyo/status/21
+ 36295882081685798
 LOCATION:新宿DHNoA（新宿区歌舞伎町1-14-7 ハヤシビル3F）
-URL:https://x.com/hiraeth_tokyo/status/2134974666934747453
+URL:https://x.com/hiraeth_tokyo/status/2136295882081685798
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:HIRAETH.Tokyo｜-TOKYO.HAJIMARI.FES- vol.9＠中野坂上S.U.B
+DTSTART;TZID=Asia/Tokyo:20261227T170000
+DTEND;TZID=Asia/Tokyo:20261227T173000
+DTSTAMP:20261225T120500Z
+UID:hiraeth-thfvol9-20261227@hiraeth.tokyo
+DESCRIPTION:💗姫咲: 出演前提（公式告知に個人名なし。休
+ 演の本人投稿なし）\n開場 11:45 / 開演 12:00\nHIRAETH.Tokyo出
+ 番 17:00-17:30\n物販 18:05-19:05（終演後物販）\n料金: 前方S 
+ 2\,500円 / 一般A 1\,500円 / 当日各+500円（+1D）\n予約: LivePoc
+ ket https://livepocket.jp/e/thfvol9 （チケ発 12/25 22:30〜）\n出演
+ : 全12組\n出典: 公式X 12/25 https://x.com/hiraeth_tokyo/status/21364
+ 14131481964850
+LOCATION:中野坂上S.U.B
+URL:https://x.com/hiraeth_tokyo/status/2136414131481964850
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜「FUTURE: SUPER LIVE」大晦日イヴ☆雪空の
  観覧車編＠大塚FUTURE:
-DTSTART;TZID=Asia/Tokyo:20261230T175500
-DTEND;TZID=Asia/Tokyo:20261230T181500
-DTSTAMP:20261223T123500Z
+DTSTART;TZID=Asia/Tokyo:20261230T180000
+DTEND;TZID=Asia/Tokyo:20261230T182000
+DTSTAMP:20261225T120500Z
 UID:hiraeth-site-20261230@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 出演前提（公式告知に個人名なし。休
- 演の本人投稿なし）\n開場 12:30 / 開演 13:00（予定）\nHIRA
- ETH.Tokyo出番 17:55-18:15 / 物販 18:25-19:15（C）\n料金: 前方 4\
+ 演の本人投稿なし）\n開場 13:00 / 開演 13:25（予定）\nHIRA
+ ETH.Tokyo出番 18:00-18:20 / 物販 18:30-19:20（B）\n料金: 前方 4\
  ,500円 / 一般 3\,000円（各D別・当日500円UP・予約のみ当日
- 払い／早割：開演までの入場で500円OFF）\n出演: 全22組
- （主催: SUPER LIVE 2026実行委員会）\n予約: TIGET https://tiget.
- net/events/549301 （チケ発 12/23 22:00〜）\n※12/23朝時点の旧
- 表記（出番17:30-17:50）から12/23公式X告知で時間変更\n出
- 典: 公式X 12/23 https://x.com/hiraeth_tokyo/status/2135571094711279915
+ 払い／早割：開演までの入場で500円OFF）\n出演: 全21組
+ ・全22枠（主催: SUPER LIVE 2026実行委員会）\n予約: TIGET htt
+ ps://tiget.net/events/549301 （チケ発 12/23 22:00〜）\n※12/23告
+ 知（出番17:55-18:15・物販C）から12/25公式再告知で時間・
+ 物販ブース変更\n出典: 公式X 12/25 https://x.com/hiraeth_tokyo/s
+ tatus/2136431792164880882
 LOCATION:大塚FUTURE:
-URL:https://x.com/hiraeth_tokyo/status/2135571094711279915
+URL:https://x.com/hiraeth_tokyo/status/2136431792164880882
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜POLAROID - EVE -＠SHIBUYA RING
