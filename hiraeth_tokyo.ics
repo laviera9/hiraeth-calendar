@@ -1119,17 +1119,19 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜新春！Girls on the cute＠ZircoTokyo
 DTSTART;TZID=Asia/Tokyo:20270104T171000
 DTEND;TZID=Asia/Tokyo:20270104T173000
-DTSTAMP:20261226T230500Z
+DTSTAMP:20261230T230000Z
 UID:hiraeth-goc-20270104@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 出演前提（本人が12/26に公式告知をリ
  ポスト。休演の本人投稿なし）\n開場 15:30 / 開演 15:50\nH
- IRAETH.Tokyo出番 17:10-17:30\n物販 17:35-18:35（B）\n料金: 前方 
- 4\,000円 / 一般 2\,000円（各1D別） / 当日+500円\n予約: Ticket
- Dive https://t-dv.com/GOC_0104 （チケ発 12/26 20:00〜）\n出演: 全
- 15組\n出典: 公式X 12/26 https://x.com/hiraeth_tokyo/status/2136779072
- 042619254
+ IRAETH.Tokyo出番 17:10-17:30\n物販 17:35-18:35（B）\n指名入場特
+ 典: 【集合写メ】+【30秒トーク延長券】+【+3ポイント】
+ （12/30公式再告知で追加）\n料金: 前方 4\,000円 / 一般 2\,
+ 000円（各1D別） / 当日+500円\n予約: TicketDive https://t-dv.com/
+ GOC_0104 （チケ発 12/26 20:00〜）\n出演: 全15組\n出典: 公式X
+  12/30 https://x.com/hiraeth_tokyo/status/2138133742522904607 ／ 12/26 ht
+ tps://x.com/hiraeth_tokyo/status/2136779072042619254
 LOCATION:ZircoTokyo
-URL:https://x.com/hiraeth_tokyo/status/2136779072042619254
+URL:https://x.com/hiraeth_tokyo/status/2138133742522904607
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜定期ライブ vol.42
@@ -1202,18 +1204,19 @@ SUMMARY:HIRAETH.Tokyo｜オンライン特典会（配信・チェキ郵送
  ）
 DTSTART;TZID=Asia/Tokyo:20261231T200000
 DTEND;TZID=Asia/Tokyo:20261231T200000
-DTSTAMP:20261217T230000Z
+DTSTAMP:20261230T230000Z
 UID:hiraeth-online-20261231@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 本人12/17「ひめ初めてのオンライン特
  典会なの」と引用投稿（参加予定・本人発言 https://x.com
  /KOHAKU_HIRAETH/status/2133555959528296526）\n配信スタート: 12/31(
- 木) 20:00ごろ（終了時刻・配信URLは未発表）\n内容: 配信
- 中にチェキを撮影＆記入して自宅へ郵送\nテーマ: 2026年
- 自分が最も輝いた服装（告知画像）\n購入: 公式BASE https
- ://hiraethtokyo.base.shop/ （入金が済んでいないと撮影・発
- 送されない）\n出典: 公式X https://x.com/hiraeth_tokyo/status/213
- 3555315828281403
-URL:https://x.com/hiraeth_tokyo/status/2133555315828281403
+ 木) 20:00ごろ（終了時刻は未発表）\n配信URL: https://www.you
+ tube.com/live/jRWk5gezZxs\n内容: 配信中にチェキを撮影＆記入
+ して自宅へ郵送\nテーマ: 2026年自分が最も輝いた服装（
+ 告知画像）\n購入: 公式BASE https://hiraethtokyo.base.shop/ （入
+ 金が済んでいないと撮影・発送されない）\n出典: 公式X
+  12/30 https://x.com/hiraeth_tokyo/status/2138077613692436531 ／ https://
+ x.com/hiraeth_tokyo/status/2133555315828281403
+URL:https://x.com/hiraeth_tokyo/status/2138077613692436531
 LOCATION:オンライン配信
 END:VEVENT
 BEGIN:VEVENT
