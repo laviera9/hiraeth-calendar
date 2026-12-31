@@ -1241,25 +1241,27 @@ URL:https://x.com/hiraeth_tokyo/status/2134253300845596801
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜新愛ニア 卒業ライブ＠中野坂上S.U.B
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-DTSTAMP:20261229T230000Z
+DTSTART;TZID=Asia/Tokyo:20270109T180500
+DTEND;TZID=Asia/Tokyo:20270109T190500
+DTSTAMP:20261231T094947Z
 UID:hiraeth-20270109-nia-graduation@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 出演前提（本人12/22に公式告知をリポ
  スト。休演の本人投稿なし https://x.com/KOHAKU_HIRAETH/status/2
- 135217505354616879 ）\n開場 16:00以降（予定） / 開演 16:00以
- 降（予定）（公式X・フライヤー画像）\nHIRAETH.Tokyo出番 
- 未定（夜帯） / 物販 未定（夜帯）\n料金: 前方 5\,000円 /
-  一般 3\,000円 / 当日+1\,000円（各D別）\n予約: LivePocket http
- s://livepocket.jp/e/niania2027-1-9 （チケ発 12/22(火) 22:30〜）\n
- 特典会: 新愛ニアの列は通常チェキ券のみ使用可（「新
- 体制限定チェキ券」など通常以外のチェキ券・写メ券
- ・動画券は使用不可。公式12/29 https://x.com/hiraeth_tokyo/stat
- us/2137836032217465314 ）\n出演: HIRAETH.Tokyo\n※LivePocketのチケ
- ットページでは開演時間 16:30 と表示（公式X・フライヤ
- ーは開場・開演とも16:00以降（予定））\n出典: 公式X 12/
- 22 https://x.com/hiraeth_tokyo/status/2135216256693186789
+ 135217505354616879 ）\n開場 16:30 / 開演 16:45\nHIRAETH.Tokyo出番 1
+ 8:05-19:05（トリ） / 物販 19:10-21:40\n料金: Sチケット（前
+ 方） 5\,000円 / Aチケット（一般） 3\,000円（各D別） / 当
+ 日+1\,000円（前回告知）\n予約: LivePocket https://livepocket.jp/
+ e/niania2027-1-9 （チケ発 12/22(火) 22:30〜） / 予約期限 1/9(
+ 土) 16:30\n特典会: 新愛ニアの列は通常チェキ券のみ使用
+ 可（「新体制限定チェキ券」など通常以外のチェキ券
+ ・写メ券・動画券は使用不可。公式12/29 https://x.com/hiraet
+ h_tokyo/status/2137836032217465314 ）\n出演: 全5組 HIRAETH.Tokyo / PA
+ TI PATI CANDY...☆ / BANZAI JAPAN / きゅんぱに！ / 汐音亜美奈\
+ n※LivePocketでは16:30と表示（公式X・タイムテーブルは開
+ 場16:30 / 開演16:45）\n出典: 公式X 12/31 https://x.com/hiraeth_tok
+ yo/status/2138555899186909422 ／ 12/22 https://x.com/hiraeth_tokyo/status
+ /2135216256693186789
 LOCATION:中野坂上S.U.B
-URL:https://x.com/hiraeth_tokyo/status/2137836032217465314
+URL:https://x.com/hiraeth_tokyo/status/2138555899186909422
 END:VEVENT
 END:VCALENDAR
