@@ -1203,19 +1203,20 @@ BEGIN:VEVENT
 SUMMARY:HIRAETH.Tokyo｜オンライン特典会（配信・チェキ郵送
  ）
 DTSTART;TZID=Asia/Tokyo:20261231T200000
-DTEND;TZID=Asia/Tokyo:20261231T200000
-DTSTAMP:20261230T230000Z
+DTEND;TZID=Asia/Tokyo:20261231T210000
+DTSTAMP:20261231T230000Z
 UID:hiraeth-online-20261231@hiraeth.tokyo
 DESCRIPTION:💗姫咲: 本人12/17「ひめ初めてのオンライン特
  典会なの」と引用投稿（参加予定・本人発言 https://x.com
- /KOHAKU_HIRAETH/status/2133555959528296526）\n配信スタート: 12/31(
- 木) 20:00ごろ（終了時刻は未発表）\n配信URL: https://www.you
- tube.com/live/jRWk5gezZxs\n内容: 配信中にチェキを撮影＆記入
- して自宅へ郵送\nテーマ: 2026年自分が最も輝いた服装（
- 告知画像）\n購入: 公式BASE https://hiraethtokyo.base.shop/ （入
- 金が済んでいないと撮影・発送されない）\n出典: 公式X
-  12/30 https://x.com/hiraeth_tokyo/status/2138077613692436531 ／ https://
- x.com/hiraeth_tokyo/status/2133555315828281403
+ /KOHAKU_HIRAETH/status/2133555959528296526）\n配信: 12/31(木) 20:00-21
+ :00（公式12/31）\n海寧らむは不参加（公式12/31）\n配信URL
+ : https://www.youtube.com/live/jRWk5gezZxs\n内容: 配信中にチェキ
+ を撮影＆記入して自宅へ郵送\nテーマ: 2026年自分が最も
+ 輝いた服装（告知画像）\n購入: 公式BASE https://hiraethtokyo
+ .base.shop/ （入金が済んでいないと撮影・発送されない
+ ）\n出典: 公式X 12/31 https://x.com/hiraeth_tokyo/status/213862140524
+ 7779008 ／ 12/30 https://x.com/hiraeth_tokyo/status/2138077613692436531 
+ ／ https://x.com/hiraeth_tokyo/status/2133555315828281403
 URL:https://x.com/hiraeth_tokyo/status/2138077613692436531
 LOCATION:オンライン配信
 END:VEVENT
